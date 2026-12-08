@@ -1,0 +1,132 @@
+{
+  "scenario": "ce1_replay",
+  "mode": "burn",
+  "config": "G-minus-G1",
+  "k_final": 3,
+  "wall_seconds": 0.65,
+  "steps": [
+    {
+      "step": "IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 82,
+        "B": 72,
+        "R": 55
+      }
+    },
+    {
+      "step": "Debit A->B 100 finalised & credited",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 100,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 100,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 86,
+        "B": 73,
+        "R": 55
+      }
+    },
+    {
+      "step": "Replay same finalised Credit attestation on B",
+      "outcome": "ok",
+      "Out": 200,
+      "E": 100,
+      "U": 0,
+      "holders": 200,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 200,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 200,
+      "I1": false,
+      "I1eq": false,
+      "J": null,
+      "J_bridge": false,
+      "heights": {
+        "A": 86,
+        "B": 74,
+        "R": 55
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116926,
+      "block": 52
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 129823,
+      "block": 82
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 109902,
+      "block": 83
+    },
+    {
+      "step": "Credit on B (finalised=True)",
+      "gasUsed": 183834,
+      "block": 73
+    },
+    {
+      "step": "Credit on B (finalised=True)",
+      "gasUsed": 92745,
+      "block": 74
+    }
+  ],
+  "final": {
+    "step": "Replay same finalised Credit attestation on B",
+    "outcome": "ok",
+    "Out": 200,
+    "E": 100,
+    "U": 0,
+    "holders": 200,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 200,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 0,
+    "supB": 200,
+    "I1": false,
+    "I1eq": false,
+    "J": null,
+    "J_bridge": false,
+    "heights": {
+      "A": 86,
+      "B": 74,
+      "R": 55
+    }
+  }
+}

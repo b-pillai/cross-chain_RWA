@@ -1,0 +1,157 @@
+{
+  "scenario": "trex_ccip_ce5",
+  "mode": "lock",
+  "config": "G-minus-G6",
+  "k_final": 3,
+  "wall_seconds": 0.854,
+  "steps": [
+    {
+      "step": "TREX IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 562,
+        "B": 442,
+        "R": 399
+      }
+    },
+    {
+      "step": "CCIP debit A->B alice->bob 60",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 40,
+      "inFlight": 60,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 563,
+        "B": 442,
+        "R": 399
+      }
+    },
+    {
+      "step": "CCIP credit on B (finalised)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 566,
+        "B": 444,
+        "R": 399
+      }
+    },
+    {
+      "step": "TREX mintByRole(dave, 100)",
+      "outcome": "ok",
+      "Out": 200,
+      "E": 100,
+      "U": 0,
+      "holders": 200,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 200,
+      "supB": 60,
+      "I1": false,
+      "I1eq": false,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 567,
+        "B": 444,
+        "R": 399
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116962,
+      "block": 396
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 143733,
+      "block": 562
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 417398,
+      "block": 563
+    },
+    {
+      "step": "CCIP credit on B (final=True)",
+      "gasUsed": 143703,
+      "block": 444
+    },
+    {
+      "step": "MintByRole",
+      "gasUsed": 68336,
+      "block": 567
+    }
+  ],
+  "final": {
+    "step": "TREX mintByRole(dave, 100)",
+    "outcome": "ok",
+    "Out": 200,
+    "E": 100,
+    "U": 0,
+    "holders": 200,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 60,
+    "escrowA": 60,
+    "bridgeB": 0,
+    "supA": 200,
+    "supB": 60,
+    "I1": false,
+    "I1eq": false,
+    "J": true,
+    "J_bridge": true,
+    "heights": {
+      "A": 567,
+      "B": 444,
+      "R": 399
+    }
+  },
+  "adapter": "ccip"
+}

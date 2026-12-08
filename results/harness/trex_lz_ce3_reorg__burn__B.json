@@ -1,0 +1,210 @@
+{
+  "scenario": "trex_lz_ce3_reorg",
+  "mode": "burn",
+  "config": "B",
+  "k_final": 3,
+  "wall_seconds": 1.267,
+  "steps": [
+    {
+      "step": "TREX IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 682,
+        "B": 536,
+        "R": 465
+      }
+    },
+    {
+      "step": "LZ debit A->B alice->bob 60",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 40,
+      "inFlight": 60,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 40,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 683,
+        "B": 536,
+        "R": 465
+      }
+    },
+    {
+      "step": "LZ credit on B (finalised)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 40,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 686,
+        "B": 537,
+        "R": 465
+      }
+    },
+    {
+      "step": "TREX redeem 40 on A at depth 0 (tentative)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 0,
+      "pending": 40,
+      "wrappedB": 60,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 687,
+        "B": 537,
+        "R": 465
+      }
+    },
+    {
+      "step": "Registry settles on tentative evidence",
+      "outcome": "ok",
+      "Out": 60,
+      "E": 60,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 687,
+        "B": 537,
+        "R": 466
+      }
+    },
+    {
+      "step": "Reorg_A: revert to pre-redemption snapshot, mine 4",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 60,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 40,
+      "supB": 60,
+      "I1": false,
+      "I1eq": false,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 690,
+        "B": 537,
+        "R": 466
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116962,
+      "block": 462
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 141465,
+      "block": 682
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 412900,
+      "block": 683
+    },
+    {
+      "step": "LZ credit on B (final=True)",
+      "gasUsed": 142537,
+      "block": 537
+    },
+    {
+      "step": "Redeem on A",
+      "gasUsed": 82531,
+      "block": 687
+    },
+    {
+      "step": "Settle (finalised=False)",
+      "gasUsed": 128994,
+      "block": 466
+    }
+  ],
+  "final": {
+    "step": "Reorg_A: revert to pre-redemption snapshot, mine 4",
+    "outcome": "ok",
+    "Out": 100,
+    "E": 60,
+    "U": 0,
+    "holders": 100,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 60,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 40,
+    "supB": 60,
+    "I1": false,
+    "I1eq": false,
+    "J": null,
+    "J_bridge": true,
+    "heights": {
+      "A": 690,
+      "B": 537,
+      "R": 466
+    }
+  },
+  "adapter": "lz"
+}

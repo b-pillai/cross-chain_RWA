@@ -1,0 +1,127 @@
+{
+  "scenario": "ce1_replay",
+  "mode": "burn",
+  "config": "G",
+  "k_final": 3,
+  "wall_seconds": 0.507,
+  "steps": [
+    {
+      "step": "IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 120,
+        "B": 103,
+        "R": 81
+      }
+    },
+    {
+      "step": "Debit A->B 100 finalised & credited",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 100,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 100,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 124,
+        "B": 104,
+        "R": 81
+      }
+    },
+    {
+      "step": "Replay same finalised Credit attestation on B",
+      "outcome": "reverted: AlreadyProcessed",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 100,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 100,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 124,
+        "B": 104,
+        "R": 81
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116926,
+      "block": 78
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 129811,
+      "block": 120
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 109902,
+      "block": 121
+    },
+    {
+      "step": "Credit on B (finalised=True)",
+      "gasUsed": 184042,
+      "block": 104
+    }
+  ],
+  "final": {
+    "step": "Replay same finalised Credit attestation on B",
+    "outcome": "reverted: AlreadyProcessed",
+    "Out": 100,
+    "E": 100,
+    "U": 0,
+    "holders": 100,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 100,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 0,
+    "supB": 100,
+    "I1": true,
+    "I1eq": true,
+    "J": null,
+    "J_bridge": true,
+    "heights": {
+      "A": 124,
+      "B": 104,
+      "R": 81
+    }
+  }
+}

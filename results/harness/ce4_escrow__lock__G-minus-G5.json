@@ -1,0 +1,132 @@
+{
+  "scenario": "ce4_escrow",
+  "mode": "lock",
+  "config": "G-minus-G5",
+  "k_final": 3,
+  "wall_seconds": 0.905,
+  "steps": [
+    {
+      "step": "IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 335,
+        "B": 263,
+        "R": 227
+      }
+    },
+    {
+      "step": "Lock 100 in bridgeA escrow & credit on B",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 100,
+      "escrowA": 100,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 100,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 339,
+        "B": 264,
+        "R": 227
+      }
+    },
+    {
+      "step": "Admin forcedTransfer from bridgeA escrow to bob",
+      "outcome": "ok",
+      "Out": 200,
+      "E": 100,
+      "U": 0,
+      "holders": 200,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 100,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 100,
+      "I1": false,
+      "I1eq": false,
+      "J": false,
+      "J_bridge": false,
+      "heights": {
+        "A": 340,
+        "B": 264,
+        "R": 227
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116926,
+      "block": 224
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 129823,
+      "block": 335
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 132054,
+      "block": 336
+    },
+    {
+      "step": "Credit on B (finalised=True)",
+      "gasUsed": 184054,
+      "block": 264
+    },
+    {
+      "step": "ForcedTransfer on A",
+      "gasUsed": 56371,
+      "block": 340
+    }
+  ],
+  "final": {
+    "step": "Admin forcedTransfer from bridgeA escrow to bob",
+    "outcome": "ok",
+    "Out": 200,
+    "E": 100,
+    "U": 0,
+    "holders": 200,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 100,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 100,
+    "supB": 100,
+    "I1": false,
+    "I1eq": false,
+    "J": false,
+    "J_bridge": false,
+    "heights": {
+      "A": 340,
+      "B": 264,
+      "R": 227
+    }
+  }
+}

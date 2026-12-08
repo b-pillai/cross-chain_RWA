@@ -1,0 +1,14 @@
+experiment,regime,source,depth_blocks,added_latency_ms,ratio_vs_transfer_delta,notes
+E1,"pooled_transfer_wall_delta (burn, G vs B)",credit_wall_ms (Anvil),3.0,1.16,,"Pooled medians: G=174.97 ms vs B=176.13 ms. 20 matched runs, exact sign p=0.2632."
+E1,"pooled_transfer_wall_delta (lock, G vs B)",credit_wall_ms (Anvil),3.0,3.75,1.0x (ref),"Pooled medians: G=179.8 ms vs B=176.05 ms. 20 matched runs, exact sign p=0.5034."
+E8,k_conf k=1 (2s/block),sim_chain_ms (2s block),1.0,2000.0,533x,G & B wait k blocks on Credit; Settle waits k in G vs 0 in B
+E8,k_conf k=1 (12s/block),sim_chain_ms (12s block),1.0,12000.0,"3,200x",G & B wait k blocks on Credit; Settle waits k in G vs 0 in B
+E1/E8,k_conf k=3 (2s/block),sim_chain_ms (2s block),3.0,6000.0,"1,600x",G & B wait k blocks on Credit; Settle waits k in G vs 0 in B (baseline E1 fast chain)
+E1/E8,k_conf k=3 (12s/block),sim_chain_ms (12s block),3.0,36000.0,"9,600x",G & B wait k blocks on Credit; Settle waits k in G vs 0 in B
+E8,k_conf k=6 (2s/block),sim_chain_ms (2s block),6.0,12000.0,"3,200x",G & B wait k blocks on Credit; Settle waits k in G vs 0 in B
+E8,k_conf k=6 (12s/block),sim_chain_ms (12s block),6.0,72000.0,"19,200x",G & B wait k blocks on Credit; Settle waits k in G vs 0 in B
+E11,"k_conf (2s/block, G median depth)",sim_chain_ms (2s block),5.0,10000.0,"2,667x",E11 D4 skew+net_delay pooled; terminal=367.5s
+E11,"k_conf (12s/block, G median depth)",sim_chain_ms (12s block),5.0,60000.0,"16,000x",E11 D4 skew+net_delay pooled; terminal=367.5s
+E11,"casper_ffg (2s/block, G median depth)",sim_chain_ms (2s block),7.5,15000.0,"4,000x",E11 D4 skew+net_delay pooled; terminal=367.5s
+E11,"casper_ffg (12s/block, G median depth)",sim_chain_ms (12s block),7.5,90000.0,"24,000x",E11 D4 skew+net_delay pooled; terminal=367.5s
+E7,destination_reject abort+refund (DL=600s),sim_chain_ms,,660000.0,"176,000x",Timeout DL dominates both G and B recovery

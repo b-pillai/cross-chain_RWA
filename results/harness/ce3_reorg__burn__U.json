@@ -1,0 +1,153 @@
+{
+  "scenario": "ce3_reorg",
+  "mode": "burn",
+  "config": "U",
+  "k_final": 3,
+  "wall_seconds": 0.755,
+  "steps": [
+    {
+      "step": "IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 219,
+        "B": 177,
+        "R": 146
+      }
+    },
+    {
+      "step": "Redeem 100 on A at depth 0 (tentative)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 0,
+      "inFlight": 0,
+      "pending": 100,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 220,
+        "B": 177,
+        "R": 146
+      }
+    },
+    {
+      "step": "Registry settles on tentative evidence (custodian pays)",
+      "outcome": "ok",
+      "Out": 0,
+      "E": 0,
+      "U": 0,
+      "holders": 0,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 220,
+        "B": 177,
+        "R": 147
+      }
+    },
+    {
+      "step": "Reorg_A: revert to pre-redemption snapshot, mine 4",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 0,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": false,
+      "I1eq": false,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 223,
+        "B": 177,
+        "R": 147
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116938,
+      "block": 143
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 129835,
+      "block": 219
+    },
+    {
+      "step": "Redeem on A",
+      "gasUsed": 77344,
+      "block": 220
+    },
+    {
+      "step": "Settle (finalised=False)",
+      "gasUsed": 128994,
+      "block": 147
+    }
+  ],
+  "final": {
+    "step": "Reorg_A: revert to pre-redemption snapshot, mine 4",
+    "outcome": "ok",
+    "Out": 100,
+    "E": 0,
+    "U": 0,
+    "holders": 100,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 0,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 100,
+    "supB": 0,
+    "I1": false,
+    "I1eq": false,
+    "J": null,
+    "J_bridge": true,
+    "heights": {
+      "A": 223,
+      "B": 177,
+      "R": 147
+    }
+  },
+  "supply_A_equals_issued": true,
+  "bridge_events": 0
+}

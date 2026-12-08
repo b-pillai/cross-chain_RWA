@@ -1,0 +1,941 @@
+﻿forge.exe : Warning: `--ir-minimum` enables `viaIR` with minimum optimization, which can result in inaccurate source 
+mappings.
+At line:33 char:1
++ & $forge coverage --report summary --no-match-coverage "(test|script) ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: `--ir-...ource mappings.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Only use this flag as a workaround if you are experiencing "stack too deep" errors.
+Note that `viaIR` is production ready since Solidity 0.8.13 and above.
+See more: https://github.com/foundry-rs/foundry/issues/3357
+Compiling 62 files with Solc 0.8.24
+Solc 0.8.24 finished in 245.08s
+Compiler run successful!
+Analysing contracts...
+Running tests...
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityLockInvariant/invariant_I1_claimConservation" file was ignored because test contract bytecode has changed.
+
+Ran 7 tests for test/unit/AttestationVerifier.t.sol:AttestationVerifierTest
+[PASS] test_acceptsThresholdSignatures() (gas: 116721)
+[PASS] test_committeeRotation() (gas: 71134)
+[PASS] test_domainSeparation() (gas: 60548)
+[PASS] test_finalityFlagIsSigned() (gas: 54238)
+[PASS] test_rejectsBelowThreshold() (gas: 38657)
+[PASS] test_rejectsDuplicateSigner() (gas: 58199)
+[PASS] test_rejectsNonMember() (gas: 66745)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 225.02ms (128.49ms CPU time)
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityLockInvariant/invariant_I1eq_noLoss" file was ignored because test contract bytecode has changed.
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityBurnInvariant/invariant_I1_claimConservation" file was ignored because test contract bytecode has changed.
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityBurnInvariant/invariant_I1eq_noLoss" file was ignored because test contract bytecode has changed.
+
+Ran 14 tests for test/unit/CrossChainBridge.t.sol:CrossChainBridgeTest
+[PASS] test_G1_replayRejected() (gas: 697716)
+[PASS] test_G2_tentativeRejected() (gas: 313537)
+[PASS] test_G3_refundNeedsAbortEvidence() (gas: 448730)
+[PASS] test_G7_nonceAssignedBySource() (gas: 465991)
+[PASS] test_abortRequiresDeadline() (gas: 458061)
+[PASS] test_abortRequiresFinalisedDebit() (gas: 314001)
+[PASS] test_abortThenRefund() (gas: 787524)
+[PASS] test_creditHappyPath() (gas: 765361)
+[PASS] test_creditRejectsTamperedDescriptor() (gas: 328982)
+[PASS] test_creditRejectsWrongDestination() (gas: 301146)
+[PASS] test_creditToIneligibleRecipientReverts() (gas: 437313)
+[PASS] test_debitRejectsUnknownOrSameChain() (gas: 72437)
+[PASS] test_debitRespectsFreeze() (gas: 81375)
+[PASS] test_reverseDirectionBurnMode() (gas: 1067432)
+Suite result: ok. 14 passed; 0 failed; 0 skipped; finished in 497.21ms (374.51ms CPU time)
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityBurnInvariant/invariant_I3_ownershipConsistency" file was ignored because test contract bytecode has changed.
+
+Ran 13 tests for test/unit/AuthoritativeRegistry.t.sol:AuthoritativeRegistryTest
+[PASS] test_G4_rejectsTentativeEvidence() (gas: 462746)
+[PASS] test_holderViewIsNotConsulted() (gas: 534711)
+[PASS] test_issueAuthBatchRecordsEntitlement() (gas: 219506)
+[PASS] test_issueAuthIncreasesEntitlement() (gas: 164714)
+[PASS] test_issueAuthMerkleBatchComputesRoot() (gas: 290252)
+[PASS] test_issueAuthRequiresFreshAlpha() (gas: 113894)
+[PASS] test_issueAuthRequiresIssuerRole() (gas: 16878)
+[PASS] test_reorgNonceRollbackAllowsDistinctRequestWithSameRid() (gas: 24164279)
+[PASS] test_settleFinalisedExtinction() (gas: 717257)
+[PASS] test_settleOnceOnly() (gas: 615443)
+[PASS] test_settleRejectsMismatchedRequest() (gas: 462016)
+[PASS] test_settleRejectsWrongEmitter() (gas: 462708)
+[PASS] test_withoutG4_acceptsTentativeEvidence() (gas: 23853750)
+Suite result: ok. 13 passed; 0 failed; 0 skipped; finished in 515.66ms (433.46ms CPU time)
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityBurnInvariant/invariant_bridgeAccounting" file was ignored because test contract bytecode has changed.
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityBurnInvariant/invariant_W3_settledCanonical" file was ignored because test contract bytecode has changed.
+
+Ran 7 tests for test/integration/Adapters.t.sol:AdaptersTest
+[PASS] test_H1_TREX_CCIP_lockAndMint_CE3_J_holds_I1_violates() (gas: 28457415)
+[PASS] test_H1_TREX_CCIP_lockAndMint_CE5_J_holds_I1_violates() (gas: 28314174)
+[PASS] test_H1_TREX_LayerZero_burnAndMint_CE3_Jburn_holds_I1_violates() (gas: 28075611)
+[PASS] test_H1_TREX_LayerZero_burnAndMint_CE5_Jburn_holds_I1_violates() (gas: 27966636)
+[PASS] test_TREX_CCIP_ablations_reproduce_CE4_and_CE5() (gas: 48646202)
+[PASS] test_TREX_CCIP_fullLifecycle_and_G5_G6_guards() (gas: 28515613)
+[PASS] test_TREX_LayerZero_fullLifecycle_and_G1_G2_G3() (gas: 28763117)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 627.55ms (583.08ms CPU time)
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityLockInvariant/invariant_I3_ownershipConsistency" file was ignored because test contract bytecode has changed.
+
+Ran 20 tests for test/unit/BondToken.t.sol:BondTokenTest
+[PASS] test_G5_adminCannotTouchEscrow() (gas: 719744)
+[PASS] test_G5_userCannotSendToBridge() (gas: 284992)
+[PASS] test_G6_authorisationIsSingleUse() (gas: 289878)
+[PASS] test_G6_mintAuthorisedBatch() (gas: 719546)
+[PASS] test_G6_mintAuthorisedWithMerkleProof() (gas: 933238)
+[PASS] test_G6_rejectsWrongEvidenceAndSigners() (gas: 264007)
+[PASS] test_G6_roleOnlyMintDisabled() (gas: 16903)
+[PASS] test_bridgeHooksRestricted() (gas: 26856)
+[PASS] test_cancelMayBurnFrozenUnits() (gas: 586182)
+[PASS] test_forcedTransferAndRecoverRequireEligibleRecipient() (gas: 433637)
+[PASS] test_forcedTransferClipsFrozen() (gas: 474488)
+[PASS] test_freezeBounds() (gas: 303593)
+[PASS] test_mintAuthorised() (gas: 415751)
+[PASS] test_mintOnlyOnHomeChain() (gas: 47922)
+[PASS] test_mintRequiresAgentAndEligibility() (gas: 208071)
+[PASS] test_postCreditFreezeHook() (gas: 2208550)
+[PASS] test_recoverMovesBalanceAndFreeze() (gas: 458546)
+[PASS] test_redeemBurnsFreeUnitsOnly() (gas: 880067)
+[PASS] test_transferRespectsFreezeAndEligibility() (gas: 486360)
+[PASS] test_wrappedTokenHasNoExtinctionInLockMode() (gas: 730335)
+Suite result: ok. 20 passed; 0 failed; 0 skipped; finished in 675.40ms (598.75ms CPU time)
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityBurnInvariant/invariant_I2_uniqueness" file was ignored because test contract bytecode has changed.
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityLockInvariant/invariant_W3_settledCanonical" file was ignored because test contract bytecode has changed.
+
+Ran 7 tests for test/integration/Lifecycle.t.sol:LifecycleBurnTest
+[PASS] test_concurrentTransfersOutOfOrder() (gas: 2629178)
+[PASS] test_creditAbortExclusive() (gas: 916173)
+[PASS] test_freezeDuringSettlement() (gas: 914570)
+[PASS] test_fullLifecycle() (gas: 4571587)
+[PASS] test_inFlightFreezeBoundsArrivingUnits() (gas: 1695521)
+[PASS] test_redeemOnSecondaryChain() (gas: 1270966)
+[PASS] test_transferRedemptionRace() (gas: 632354)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 759.19ms (673.26ms CPU time)
+
+Ran 17 tests for test/integration/Counterexamples.t.sol:CounterexamplesBurnTest
+[PASS] test_CE1_replay_blockedInG() (gas: 24632325)
+[PASS] test_CE1_replay_violatesWithoutG1() (gas: 24634111)
+[PASS] test_CE2_prematureCredit_blockedInG() (gas: 24400932)
+[PASS] test_CE2_prematureCredit_violatesWithoutG2() (gas: 24537560)
+[PASS] test_CE3_blockedInG() (gas: 24326857)
+[PASS] test_CE3_violatesInBaseline() (gas: 24425106)
+[PASS] test_CE3_violatesWithoutG4() (gas: 24424560)
+[PASS] test_CE4analogue_burn_withoutG5() (gas: 24232178)
+[PASS] test_CE5_blockedInG() (gas: 24205418)
+[PASS] test_CE5_burn_silentUnderJ_burn() (gas: 24647936)
+[PASS] test_CE5_shortest_violatesWithoutG6() (gas: 23957568)
+[PASS] test_CE5_unrecordedRegistrarSignature_blockedInG() (gas: 24341701)
+[PASS] test_CE6_blockedInG() (gas: 24649378)
+[PASS] test_CE6_timeoutRefund_violatesWithoutG3() (gas: 24650941)
+[PASS] test_Prop4_blockedInG() (gas: 24092837)
+[PASS] test_Prop4_noLoss_violatesWithoutG7() (gas: 24754507)
+[PASS] test_Prop4_stuckTransfer_withoutG7() (gas: 24953024)
+Suite result: ok. 17 passed; 0 failed; 0 skipped; finished in 1.39s (1.37s CPU time)
+
+Ran 7 tests for test/integration/Lifecycle.t.sol:LifecycleLockTest
+[PASS] test_concurrentTransfersOutOfOrder() (gas: 2882840)
+[PASS] test_creditAbortExclusive() (gas: 964022)
+[PASS] test_freezeDuringSettlement() (gas: 962417)
+[PASS] test_fullLifecycle() (gas: 5196518)
+[PASS] test_inFlightFreezeBoundsArrivingUnits() (gas: 1802147)
+[PASS] test_prop1_supplySumOvercounts() (gas: 1067700)
+[PASS] test_transferRedemptionRace() (gas: 702460)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 636.34ms (588.15ms CPU time)
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityLockInvariant/invariant_I2_uniqueness" file was ignored because test contract bytecode has changed.
+Warning: Failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invariant/failures/ClaimI
+ntegrityLockInvariant/invariant_bridgeAccounting" file was ignored because test contract bytecode has changed.
+
+Ran 22 tests for test/integration/Counterexamples.t.sol:CounterexamplesLockTest
+[PASS] test_CE1_replay_blockedInG() (gas: 24700119)
+[PASS] test_CE1_replay_violatesWithoutG1() (gas: 24676740)
+[PASS] test_CE2_prematureCredit_blockedInG() (gas: 24459394)
+[PASS] test_CE2_prematureCredit_violatesWithoutG2() (gas: 24580143)
+[PASS] test_CE3_blockedInG() (gas: 24342783)
+[PASS] test_CE3_violatesInBaseline() (gas: 24411568)
+[PASS] test_CE3_violatesWithoutG4() (gas: 24411045)
+[PASS] test_CE4_blockedInG() (gas: 24654735)
+[PASS] test_CE4_inFlight_withoutG5() (gas: 24436228)
+[PASS] test_CE4_violatesInBaseline() (gas: 24651313)
+[PASS] test_CE4_violatesWithoutG5() (gas: 24651158)
+[PASS] test_CE5_blockedInG() (gas: 24221321)
+[PASS] test_CE5_fullShape_blockedInG() (gas: 24680363)
+[PASS] test_CE5_shortest_violatesWithoutG6() (gas: 23957569)
+[PASS] test_CE5_unrecordedRegistrarSignature_blockedInG() (gas: 24357627)
+[PASS] test_CE5_violatesInBaseline() (gas: 24726926)
+[PASS] test_CE5_violatesWithoutG6() (gas: 24726587)
+[PASS] test_CE6_blockedInG() (gas: 24717057)
+[PASS] test_CE6_timeoutRefund_violatesWithoutG3() (gas: 24654853)
+[PASS] test_Prop4_blockedInG() (gas: 24092861)
+[PASS] test_Prop4_noLoss_violatesWithoutG7() (gas: 24797803)
+[PASS] test_Prop4_stuckTransfer_withoutG7() (gas: 24996343)
+Suite result: ok. 22 passed; 0 failed; 0 skipped; finished in 73.77s (1.52s CPU time)
+
+Ran 7 tests for test/invariant/ClaimIntegrity.invariant.t.sol:ClaimIntegrityLockInvariant
+[PASS] invariant_I1_claimConservation() (runs: 128, calls: 7680, reverts: 2324)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 83      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 9       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 94      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 126     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 99      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 70      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 83      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 6       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 18      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 140     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 324     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 186     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_I1eq_noLoss() (runs: 128, calls: 7680, reverts: 2323)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 83      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 9       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 94      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 126     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 100     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 70      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 82      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 6       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 18      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 140     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 323     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 186     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_I2_uniqueness() (runs: 128, calls: 7680, reverts: 2300)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 78      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 9       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 92      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 116     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 94      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 71      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 85      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 4       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 16      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 135     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 321     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 183     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 94      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_I3_ownershipConsistency() (runs: 128, calls: 7680, reverts: 2298)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 78      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 9       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 92      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 116     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 94      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 71      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 4       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 16      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 135     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 321     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 183     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 93      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_W3_settledCanonical() (runs: 128, calls: 7680, reverts: 2299)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 78      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 9       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 92      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 116     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 94      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 71      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 4       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 16      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 135     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 321     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 183     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 94      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_bridgeAccounting() (runs: 128, calls: 7680, reverts: 2316)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 86      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 8       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 97      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 126     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 97      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 71      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 81      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 7       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 16      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 136     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 317     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 187     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 85      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_frozenWithinBalance() (runs: 128, calls: 7680, reverts: 2301)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 78      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 9       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 92      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 116     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 95      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 71      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 5       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 16      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 135     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 321     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 183     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 94      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 100.39s (427.96s CPU time)
+
+Ran 7 tests for test/invariant/ClaimIntegrity.invariant.t.sol:ClaimIntegrityBurnInvariant
+[PASS] invariant_I1_claimConservation() (runs: 128, calls: 7680, reverts: 2294)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 79      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 91      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 116     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 106     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 70      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 14      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 137     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 323     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 187     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 85      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_I1eq_noLoss() (runs: 128, calls: 7680, reverts: 2297)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 79      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 91      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 117     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 108     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 69      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 83      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 14      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 137     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 324     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 188     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 85      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_I2_uniqueness() (runs: 128, calls: 7680, reverts: 2306)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 91      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 124     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 104     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 68      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 88      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 19      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 133     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 320     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 185     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 88      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_I3_ownershipConsistency() (runs: 128, calls: 7680, reverts: 2305)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 91      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 124     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 104     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 68      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 87      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 19      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 133     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 320     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 185     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 88      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_W3_settledCanonical() (runs: 128, calls: 7680, reverts: 2305)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 91      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 124     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 104     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 68      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 87      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 19      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 133     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 320     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 185     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 88      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_bridgeAccounting() (runs: 128, calls: 7680, reverts: 2305)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 91      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 124     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 104     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 68      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 87      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 19      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 133     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 320     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 185     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 88      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_frozenWithinBalance() (runs: 128, calls: 7680, reverts: 2307)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 343   | 84      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 355   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 332   | 91      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 333   | 333     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 318   | 124     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 349   | 106     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 286   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 324   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 322   | 68      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 332   | 87      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 333   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 342   | 19      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 317   | 133     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 353   | 320     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 316   | 316     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 340   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 346   | 185     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 343   | 88      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 353   | 353     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 353   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 329   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 342   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 115.67s (493.10s CPU time)
+
+Ran 11 test suites in 115.96s (295.15s CPU time): 128 tests passed, 0 failed, 0 skipped (128 total tests)
+
+╭------------------------------------+------------------+------------------+-----------------+-----------------╮
+| File                               | % Lines          | % Statements     | % Branches      | % Funcs         |
++==============================================================================================================+
+| src/AttestationVerifier.sol        | 93.33% (28/30)   | 92.50% (37/40)   | 60.00% (3/5)    | 83.33% (5/6)    |
+|------------------------------------+------------------+------------------+-----------------+-----------------|
+| src/AuthoritativeRegistry.sol      | 100.00% (69/69)  | 88.24% (75/85)   | 28.57% (4/14)   | 100.00% (9/9)   |
+|------------------------------------+------------------+------------------+-----------------+-----------------|
+| src/BondToken.sol                  | 96.67% (203/210) | 88.93% (249/280) | 61.19% (41/67)  | 93.55% (29/31)  |
+|------------------------------------+------------------+------------------+-----------------+-----------------|
+| src/CrossChainBridge.sol           | 100.00% (66/66)  | 94.68% (89/94)   | 66.67% (12/18)  | 100.00% (9/9)   |
+|------------------------------------+------------------+------------------+-----------------+-----------------|
+| src/adapters/MessagingAdapters.sol | 78.20% (104/133) | 73.46% (119/162) | 42.11% (16/38)  | 84.21% (16/19)  |
+|------------------------------------+------------------+------------------+-----------------+-----------------|
+| src/adapters/TREXAdapter.sol       | 62.96% (102/162) | 59.12% (107/181) | 22.45% (11/49)  | 56.25% (18/32)  |
+|------------------------------------+------------------+------------------+-----------------+-----------------|
+| src/lens/ClaimLens.sol             | 0.00% (0/39)     | 0.00% (0/52)     | 100.00% (0/0)   | 0.00% (0/2)     |
+|------------------------------------+------------------+------------------+-----------------+-----------------|
+| src/libraries/Guards.sol           | 100.00% (2/2)    | 100.00% (3/3)    | 100.00% (0/0)   | 100.00% (1/1)   |
+|------------------------------------+------------------+------------------+-----------------+-----------------|
+| src/libraries/XTypes.sol           | 97.37% (37/38)   | 97.78% (44/45)   | 0.00% (0/2)     | 100.00% (11/11) |
+|------------------------------------+------------------+------------------+-----------------+-----------------|
+| Total                              | 81.58% (611/749) | 76.75% (723/942) | 45.08% (87/193) | 81.67% (98/120) |
+╰------------------------------------+------------------+------------------+-----------------+-----------------╯

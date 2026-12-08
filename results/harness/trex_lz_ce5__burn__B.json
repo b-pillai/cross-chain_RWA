@@ -1,0 +1,157 @@
+{
+  "scenario": "trex_lz_ce5",
+  "mode": "burn",
+  "config": "B",
+  "k_final": 3,
+  "wall_seconds": 0.935,
+  "steps": [
+    {
+      "step": "TREX IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 659,
+        "B": 518,
+        "R": 452
+      }
+    },
+    {
+      "step": "LZ debit A->B alice->bob 60",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 40,
+      "inFlight": 60,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 40,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 660,
+        "B": 518,
+        "R": 452
+      }
+    },
+    {
+      "step": "LZ credit on B (finalised)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 40,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 663,
+        "B": 519,
+        "R": 452
+      }
+    },
+    {
+      "step": "TREX mintByRole(dave, 100)",
+      "outcome": "ok",
+      "Out": 200,
+      "E": 100,
+      "U": 0,
+      "holders": 200,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 140,
+      "supB": 60,
+      "I1": false,
+      "I1eq": false,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 664,
+        "B": 519,
+        "R": 452
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116962,
+      "block": 449
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 141477,
+      "block": 659
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 412900,
+      "block": 660
+    },
+    {
+      "step": "LZ credit on B (final=True)",
+      "gasUsed": 142537,
+      "block": 519
+    },
+    {
+      "step": "MintByRole",
+      "gasUsed": 68336,
+      "block": 664
+    }
+  ],
+  "final": {
+    "step": "TREX mintByRole(dave, 100)",
+    "outcome": "ok",
+    "Out": 200,
+    "E": 100,
+    "U": 0,
+    "holders": 200,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 60,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 140,
+    "supB": 60,
+    "I1": false,
+    "I1eq": false,
+    "J": null,
+    "J_bridge": true,
+    "heights": {
+      "A": 664,
+      "B": 519,
+      "R": 452
+    }
+  },
+  "adapter": "lz"
+}

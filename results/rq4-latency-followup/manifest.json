@@ -1,0 +1,53 @@
+{
+  "experiment": "E1",
+  "status": "complete",
+  "started_utc": "2026-12-08T00:29:45.787198+00:00",
+  "order_seed": 20261208,
+  "workload_master_seed": 20261116,
+  "workload": {
+    "n_transfers": 10
+  },
+  "blocks": 5,
+  "pairs_per_mode_per_block": 4,
+  "k_final": 3,
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "anvil": "anvil Version: 1.5.1-v1.5.1\nCommit SHA: b0a9dd9ceda36f63e2326ce530c10e6916f4b8a2\nBuild Timestamp: 2025-12-19T14:09:59.439684500Z (1766153399)\nBuild Profile: maxperf",
+  "dependencies": {
+    "web3": "7.6.0",
+    "eth-account": "0.14.0",
+    "eth-abi": "6.0.0"
+  },
+  "workload_code_sha256": "5d5ba1c07e00b65c39f113635ef75daf1cde0affd396e02e59c31a1d4d80acf9",
+  "followup_code_sha256": "6380f4c96222920da3f6d5e8f34ba620b538afef54710097811b1d629a3708f1",
+  "contract_artifacts": {
+    "AttestationVerifier": {
+      "compiler": "0.8.24+commit.e11b9ed9",
+      "bytecode_sha256": "79d83d7e17bd2a97d292e0f371fda13bea3996cdd781df105babd613fdb3cd03"
+    },
+    "AuthoritativeRegistry": {
+      "compiler": "0.8.24+commit.e11b9ed9",
+      "bytecode_sha256": "dfb87e84d65deb8a98f6bbe88b8306b2dcdab9379adb05bd4ff970c569b9b398"
+    },
+    "BondToken": {
+      "compiler": "0.8.24+commit.e11b9ed9",
+      "bytecode_sha256": "379f566cf8bb94678711ed3cdcc5010c309f55fd8bd6cf5108f305cb7f7e86ba"
+    },
+    "CrossChainBridge": {
+      "compiler": "0.8.24+commit.e11b9ed9",
+      "bytecode_sha256": "0f90f29166121384bae18603ee0c2a68830c5756b4cabd5d0cd2738d5204a7cc"
+    },
+    "ClaimLens": {
+      "compiler": "0.8.24+commit.e11b9ed9",
+      "bytecode_sha256": "d3b9bce794def787e14322dd2464c0b164204c58102eef3df3bdd49a9f0116c9"
+    }
+  },
+  "finished_utc": "2026-12-08T00:38:14.668047+00:00",
+  "outputs_sha256": {
+    "schedule.csv": "182026f90bcfeb7bc0ca8e55b3a48c7d7ffdb436a036a990f939886cbb9c8efb",
+    "runs.csv": "3dc8c4e5249ebc42bb442756dfb861c2f50a993577184044cbed8423b791d9ba",
+    "transfers.csv": "8a372dacb9b67c7fe59e8dffa79f48bc9adfca580e1258ec194e0b7ab724256c",
+    "pairs.csv": "ef7ea27378c783f7080ef56fa2b391d1b2e60137422936ff8d65deb37493047f",
+    "summary.json": "88241e3de27828ebc9070aa2167b52419d14852c9b0ef171a91852d23123b1b2"
+  }
+}

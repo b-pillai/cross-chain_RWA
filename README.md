@@ -63,7 +63,8 @@ Fuzz *verdicts* were the same in every run made, but exact call counts are not r
 1. Install Foundry 1.5.1: `curl -L https://foundry.paradigm.xyz | bash && foundryup --install 1.5.1`,
    or download the release archive for your platform from
    github.com/foundry-rs/foundry/releases and put `forge`, `anvil` and `cast` on the PATH.
-2. From this directory, run `./scripts/setup.sh`. It initialises git if needed, installs the
+2. In a Git checkout, run `git submodule update --init --recursive` to check out the
+   pinned Solidity dependencies. From this directory, run `./scripts/setup.sh`. It initialises git if needed, installs the
    pinned libraries with `forge install`, installs the Python requirements and compiles. On a
    system-managed Python, add `PIP_FLAGS=--break-system-packages` or use a virtual environment.
 
@@ -71,13 +72,16 @@ Fuzz *verdicts* were the same in every run made, but exact call counts are not r
 
 | Command | What it does |
 | --- | --- |
-| `forge test` | all 109 tests (unit, integration, invariant) for G in both modes |
+| `forge test` | project test suites, including unit, integration, and invariant checks |
 | `make unit` / `make integration` / `make invariant` | subsets |
 | `./scripts/run_ablation_fuzz.sh` | invariant suite against G, G∖G1 … G∖G7 and B in both modes; writes `results/ablation_fuzz.tsv` |
 | `python3 -m harness.scenarios [name]` | three-node scenarios with real reorganisations (starts and stops anvil) |
 | `./scripts/deploy_local.sh` | starts three anvil nodes and deploys with Foundry scripts (`MODE=lock\|burn`, `GUARDS=0..127`) |
 | `make gas`, `make coverage` | gas report and line/branch coverage |
 | `./scripts/reproduce.sh` | regenerates every file in `results/` |
+
+The [Foundry verification report](results/foundry-verification/README.md) reconciles the
+compiled inventory with the historical log and the latest scoped run.
 
 Guard configurations: G = 127, B = 71, G∖G1 = 126, G∖G2 = 125, G∖G3 = 123, G∖G4 = 119,
 G∖G5 = 111, G∖G6 = 95, G∖G7 = 63.
@@ -148,3 +152,6 @@ recorded campaign comprises 2,082 runs and 33,930 steps.
 Run it with `./scripts/run_stage5.sh` (full campaign plus analysis, about 60–80 minutes on 2
 cores) or `./scripts/run_stage5.sh --smoke`. The analysis additionally needs
 `pip install -r harness/requirements-analysis.txt` (versions used: numpy 2.5.3, scipy 1.18.1, pandas 3.0.5, matplotlib 3.11.2, tabulate 0.10.0).
+
+The [RQ4 latency follow-up](results/rq4-latency-followup/README.md) repeats the honest E1
+workload with randomized, balanced G/B order and analyzes paired run medians.

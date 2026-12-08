@@ -1,0 +1,128 @@
+{
+  "scenario": "deep_reorg_T2_violated",
+  "mode": "burn",
+  "config": "G",
+  "k_final": 3,
+  "wall_seconds": 0.736,
+  "steps": [
+    {
+      "step": "IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 524,
+        "B": 409,
+        "R": 373
+      }
+    },
+    {
+      "step": "Debit, 3 confirmations, credit on B (finalised)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 100,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 100,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 528,
+        "B": 410,
+        "R": 373
+      }
+    },
+    {
+      "step": "OUT OF MODEL: reorg of A deeper than k=3 removes the 'final' debit",
+      "outcome": "ok",
+      "Out": 200,
+      "E": 100,
+      "U": 0,
+      "holders": 200,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 100,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 100,
+      "I1": false,
+      "I1eq": false,
+      "J": null,
+      "J_bridge": false,
+      "heights": {
+        "A": 529,
+        "B": 410,
+        "R": 373
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116938,
+      "block": 370
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 129823,
+      "block": 524
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 109902,
+      "block": 525
+    },
+    {
+      "step": "Credit on B (finalised=True)",
+      "gasUsed": 184042,
+      "block": 410
+    }
+  ],
+  "final": {
+    "step": "OUT OF MODEL: reorg of A deeper than k=3 removes the 'final' debit",
+    "outcome": "ok",
+    "Out": 200,
+    "E": 100,
+    "U": 0,
+    "holders": 200,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 100,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 100,
+    "supB": 100,
+    "I1": false,
+    "I1eq": false,
+    "J": null,
+    "J_bridge": false,
+    "heights": {
+      "A": 529,
+      "B": 410,
+      "R": 373
+    }
+  },
+  "assumption_violated": "T2"
+}

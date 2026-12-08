@@ -1,0 +1,26 @@
+{
+  "burn": {
+    "pairs": 20,
+    "transfers_per_run": 10,
+    "median_paired_g_minus_b_ms": 1.54425,
+    "median_g_minus_b_ms_by_first": {
+      "G": 1.54425,
+      "B": 0.53925
+    },
+    "exact_two_sided_p": 0.8325617283950617,
+    "assignments": 7776,
+    "holm_p": 0.8325617283950617
+  },
+  "lock": {
+    "pairs": 20,
+    "transfers_per_run": 10,
+    "median_paired_g_minus_b_ms": -3.9875,
+    "median_g_minus_b_ms_by_first": {
+      "G": 0.5715,
+      "B": -8.50025
+    },
+    "exact_two_sided_p": 0.04449588477366255,
+    "assignments": 7776,
+    "holm_p": 0.0889917695473251
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "scenario": "trex_lz_ce3_reorg",
+  "mode": "burn",
+  "config": "G",
+  "k_final": 3,
+  "wall_seconds": 1.746,
+  "steps": [
+    {
+      "step": "TREX IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 730,
+        "B": 572,
+        "R": 492
+      }
+    },
+    {
+      "step": "LZ debit A->B alice->bob 60",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 40,
+      "inFlight": 60,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 40,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 731,
+        "B": 572,
+        "R": 492
+      }
+    },
+    {
+      "step": "LZ credit on B (finalised)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 40,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 734,
+        "B": 573,
+        "R": 492
+      }
+    },
+    {
+      "step": "TREX redeem 40 on A at depth 0 (tentative)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 0,
+      "pending": 40,
+      "wrappedB": 60,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 735,
+        "B": 573,
+        "R": 492
+      }
+    },
+    {
+      "step": "Registry settles on tentative evidence",
+      "outcome": "reverted: NotFinal",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 0,
+      "pending": 40,
+      "wrappedB": 60,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 735,
+        "B": 573,
+        "R": 492
+      }
+    },
+    {
+      "step": "Reorg_A: revert to pre-redemption snapshot, mine 4",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 40,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 738,
+        "B": 573,
+        "R": 492
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116962,
+      "block": 489
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 143733,
+      "block": 730
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 412900,
+      "block": 731
+    },
+    {
+      "step": "LZ credit on B (final=True)",
+      "gasUsed": 142537,
+      "block": 573
+    },
+    {
+      "step": "Redeem on A",
+      "gasUsed": 82531,
+      "block": 735
+    }
+  ],
+  "final": {
+    "step": "Reorg_A: revert to pre-redemption snapshot, mine 4",
+    "outcome": "ok",
+    "Out": 100,
+    "E": 100,
+    "U": 0,
+    "holders": 100,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 60,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 40,
+    "supB": 60,
+    "I1": true,
+    "I1eq": true,
+    "J": null,
+    "J_bridge": true,
+    "heights": {
+      "A": 738,
+      "B": 573,
+      "R": 492
+    }
+  },
+  "adapter": "lz"
+}

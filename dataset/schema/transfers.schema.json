@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "transfers",
+  "description": "One row per cross-chain transfer descriptor debited in a run, with its life cycle.",
+  "type": "object",
+  "properties": {
+    "run_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Run identifier"
+    },
+    "exp": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Experiment"
+    },
+    "transfer_key": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Descriptor hash"
+    },
+    "id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Transfer identifier keccak(src, nonce)"
+    },
+    "src": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source chain"
+    },
+    "dst": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Destination chain"
+    },
+    "from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Sender"
+    },
+    "to": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Recipient"
+    },
+    "amount": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Amount"
+    },
+    "deadline": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Deadline (unix s)"
+    },
+    "debit_step": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Step of the Debit"
+    },
+    "debit_block": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Source block of the Debit"
+    },
+    "debit_time": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Simulated time of the Debit"
+    },
+    "credit_step": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Step of the first successful Credit"
+    },
+    "credit_time": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Time of that Credit"
+    },
+    "credit_src_depth": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Depth of the Debit (source blocks) when the Credit was submitted"
+    },
+    "credit_wall_ms": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Wall-clock ms from Debit submission to Credit receipt (local testbed)"
+    },
+    "abort_step": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Step of the Abort"
+    },
+    "refund_step": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Step of the Refund"
+    },
+    "refund_time": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Time of the Refund"
+    },
+    "final_status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "credited | refunded | aborted | in_flight | debit_reorged | credited+refunded | credited_without_debit"
+    }
+  },
+  "required": [
+    "run_id"
+  ]
+}

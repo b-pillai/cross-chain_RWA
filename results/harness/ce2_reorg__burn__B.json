@@ -1,0 +1,171 @@
+{
+  "scenario": "ce2_reorg",
+  "mode": "burn",
+  "config": "B",
+  "k_final": 3,
+  "wall_seconds": 0.734,
+  "steps": [
+    {
+      "step": "IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 177,
+        "B": 148,
+        "R": 120
+      }
+    },
+    {
+      "step": "Debit A->B 100 at depth 0 (tentative)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 0,
+      "inFlight": 100,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 178,
+        "B": 148,
+        "R": 120
+      }
+    },
+    {
+      "step": "Relayer delivers tentative attestation to B",
+      "outcome": "reverted: NotFinal",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 0,
+      "inFlight": 100,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 178,
+        "B": 148,
+        "R": 120
+      }
+    },
+    {
+      "step": "Reorg_A: revert to pre-debit snapshot, mine 4",
+      "outcome": "debit removed=True",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 181,
+        "B": 148,
+        "R": 120
+      }
+    },
+    {
+      "step": "Honest relayer retries with finalised attestation",
+      "outcome": "reverted: AttesterRefused:not-canonical",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 181,
+        "B": 148,
+        "R": 120
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116938,
+      "block": 117
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 129835,
+      "block": 177
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 109902,
+      "block": 178
+    }
+  ],
+  "final": {
+    "step": "Honest relayer retries with finalised attestation",
+    "outcome": "reverted: AttesterRefused:not-canonical",
+    "Out": 100,
+    "E": 100,
+    "U": 0,
+    "holders": 100,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 0,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 100,
+    "supB": 0,
+    "I1": true,
+    "I1eq": true,
+    "J": null,
+    "J_bridge": true,
+    "heights": {
+      "A": 181,
+      "B": 148,
+      "R": 120
+    }
+  },
+  "debit_removed_by_reorg": true
+}

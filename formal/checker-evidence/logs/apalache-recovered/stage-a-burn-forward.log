@@ -1,0 +1,504 @@
+2026-12-07T09:44:26,235 [main] INFO  a.f.a.t.Tool$ - # APALACHE version: 0.63.0 | build: 67b8ec6
+2026-12-07T09:44:26,246 [main] INFO  a.f.a.i.c.ApalacheConfigResolver$ -   > StageA_Type.cfg: Loading TLC configuration
+2026-12-07T09:44:26,421 [main] INFO  a.f.a.i.c.ApalacheConfigResolver$ -   > Using init predicate(s) InitInd_StageA from the TLC config
+2026-12-07T09:44:26,421 [main] INFO  a.f.a.i.c.ApalacheConfigResolver$ -   > Using next predicate(s) ForwardNext from the TLC config
+2026-12-07T09:44:26,421 [main] INFO  a.f.a.i.c.ApalacheConfigResolver$ -   > Using inv predicate(s) IndInv_Type from the TLC config
+2026-12-07T09:44:26,421 [main] INFO  a.f.a.t.t.o.CheckCmd - Tuning: 
+2026-12-07T09:44:26,920 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #0: SanyParser
+2026-12-07T09:44:29,098 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #0: SanyParser [OK]
+2026-12-07T09:44:29,100 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #1: TypeCheckerSnowcat
+2026-12-07T09:44:29,100 [main] INFO  a.f.a.t.p.t.EtcTypeCheckerPassImpl -  > Running Snowcat .::.
+2026-12-07T09:44:59,501 [main] INFO  a.f.a.t.p.t.EtcTypeCheckerPassImpl -  > Your types are purrfect!
+2026-12-07T09:44:59,501 [main] INFO  a.f.a.t.p.t.EtcTypeCheckerPassImpl -  > All expressions are typed
+2026-12-07T09:44:59,501 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #1: TypeCheckerSnowcat [OK]
+2026-12-07T09:44:59,501 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #2: ConfigurationPass
+2026-12-07T09:45:00,162 [main] INFO  a.f.a.t.p.p.ConfigurationPassImpl -   > StageA_Type.cfg: found INVARIANTS: IndInv_Type
+2026-12-07T09:45:00,174 [main] INFO  a.f.a.t.p.p.ConfigurationPassImpl -   > Set the initialization predicate to InitInd_StageA
+2026-12-07T09:45:00,176 [main] INFO  a.f.a.t.p.p.ConfigurationPassImpl -   > Set the transition predicate to ForwardNext
+2026-12-07T09:45:00,176 [main] INFO  a.f.a.t.p.p.ConfigurationPassImpl -   > Set the constant initialization predicate to CInit
+2026-12-07T09:45:00,176 [main] INFO  a.f.a.t.p.p.ConfigurationPassImpl -   > Set an invariant to IndInv_Type
+2026-12-07T09:45:00,201 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #2: ConfigurationPass [OK]
+2026-12-07T09:45:00,201 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #3: DesugarerPass
+2026-12-07T09:45:00,201 [main] INFO  a.f.a.t.p.p.DesugarerPassImpl -   > Desugaring...
+2026-12-07T09:45:00,392 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #3: DesugarerPass [OK]
+2026-12-07T09:45:00,392 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #4: InlinePass
+2026-12-07T09:45:00,395 [main] INFO  a.f.a.t.p.p.InlinePassImpl - Leaving only relevant operators: CInit, CInitPrimed, ForwardNext, IndInv_Type, InitInd_StageA, InitInd_StageAPrimed
+2026-12-07T09:45:00,970 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #4: InlinePass [OK]
+2026-12-07T09:45:00,970 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #5: TemporalPass
+2026-12-07T09:45:00,970 [main] INFO  a.f.a.t.p.p.TemporalPassImpl -   > Rewriting temporal operators...
+2026-12-07T09:45:00,970 [main] INFO  a.f.a.t.p.p.TemporalPassImpl -   > No temporal property specified, nothing to encode
+2026-12-07T09:45:00,975 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #5: TemporalPass [OK]
+2026-12-07T09:45:00,975 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #6: InlinePass
+2026-12-07T09:45:00,976 [main] INFO  a.f.a.t.p.p.InlinePassImpl - Leaving only relevant operators: CInit, CInitPrimed, ForwardNext, IndInv_Type, InitInd_StageA, InitInd_StageAPrimed
+2026-12-07T09:45:01,035 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #6: InlinePass [OK]
+2026-12-07T09:45:01,035 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #7: PrimingPass
+2026-12-07T09:45:01,048 [main] INFO  a.f.a.t.p.a.PrimingPassImpl -   > Introducing CInitPrimed for CInit'
+2026-12-07T09:45:01,049 [main] INFO  a.f.a.t.p.a.PrimingPassImpl -   > Introducing InitInd_StageAPrimed for InitInd_StageA'
+2026-12-07T09:45:01,053 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #7: PrimingPass [OK]
+2026-12-07T09:45:01,054 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #8: VCGen
+2026-12-07T09:45:01,055 [main] INFO  a.f.a.t.b.p.VCGenPassImpl -   > Producing verification conditions from the invariant IndInv_Type
+2026-12-07T09:45:01,085 [main] INFO  a.f.a.t.b.VCGenerator -   > VCGen produced 39 verification condition(s)
+2026-12-07T09:45:01,096 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #8: VCGen [OK]
+2026-12-07T09:45:01,096 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #9: PreprocessingPass
+2026-12-07T09:45:01,096 [main] INFO  a.f.a.t.p.p.PreproPassImpl -   > Before preprocessing: unique renaming
+2026-12-07T09:45:01,113 [main] INFO  a.f.a.t.p.p.PreproPassImpl -  > Applying standard transformations:
+2026-12-07T09:45:01,113 [main] INFO  a.f.a.t.p.p.PreproPassImpl -   > PrimePropagation
+2026-12-07T09:45:01,130 [main] INFO  a.f.a.t.p.p.PreproPassImpl -   > Desugarer
+2026-12-07T09:45:01,180 [main] INFO  a.f.a.t.p.p.PreproPassImpl -   > UniqueRenamer
+2026-12-07T09:45:01,230 [main] INFO  a.f.a.t.p.p.PreproPassImpl -   > Normalizer
+2026-12-07T09:45:01,293 [main] INFO  a.f.a.t.p.p.PreproPassImpl -   > SetMembershipSimplifier
+2026-12-07T09:45:01,321 [main] INFO  a.f.a.t.p.p.PreproPassImpl -   > Keramelizer
+2026-12-07T09:45:01,381 [main] INFO  a.f.a.t.p.p.PreproPassImpl -   > After preprocessing: UniqueRenamer
+2026-12-07T09:45:01,456 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #9: PreprocessingPass [OK]
+2026-12-07T09:45:01,458 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #10: TransitionFinderPass
+2026-12-07T09:45:01,680 [main] INFO  a.f.a.t.p.a.TransitionPassImpl -   > Found 1 initializing transitions
+2026-12-07T09:45:01,737 [main] INFO  a.f.a.t.p.a.TransitionPassImpl -   > Found 17 transitions
+2026-12-07T09:45:01,739 [main] INFO  a.f.a.t.p.a.TransitionPassImpl -   > Found constant initializer CInit
+2026-12-07T09:45:01,749 [main] INFO  a.f.a.t.p.a.TransitionPassImpl -   > Applying unique renaming
+2026-12-07T09:45:01,771 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #10: TransitionFinderPass [OK]
+2026-12-07T09:45:01,771 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #11: OptimizationPass
+2026-12-07T09:45:01,784 [main] INFO  a.f.a.t.p.p.OptPassImpl -  > Applying optimizations:
+2026-12-07T09:45:01,785 [main] INFO  a.f.a.t.p.p.OptPassImpl -   > ConstSimplifier
+2026-12-07T09:45:01,880 [main] INFO  a.f.a.t.p.p.OptPassImpl -   > ExprOptimizer
+2026-12-07T09:45:01,910 [main] INFO  a.f.a.t.p.p.OptPassImpl -   > SetMembershipSimplifier
+2026-12-07T09:45:01,921 [main] INFO  a.f.a.t.p.p.OptPassImpl -   > ConstSimplifier
+2026-12-07T09:45:02,017 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #11: OptimizationPass [OK]
+2026-12-07T09:45:02,019 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #12: AnalysisPass
+2026-12-07T09:45:02,026 [main] INFO  a.f.a.t.b.p.AnalysisPassImpl -  > Marking skolemizable existentials and sets to be expanded...
+2026-12-07T09:45:02,027 [main] INFO  a.f.a.t.b.p.AnalysisPassImpl -   > Skolemization
+2026-12-07T09:45:02,033 [main] INFO  a.f.a.t.b.p.AnalysisPassImpl -   > Expansion
+2026-12-07T09:45:02,058 [main] INFO  a.f.a.t.b.p.AnalysisPassImpl -   > Remove unused let-in defs
+2026-12-07T09:45:02,077 [main] INFO  a.f.a.t.b.p.AnalysisPassImpl -  > Running analyzers...
+2026-12-07T09:45:02,097 [main] INFO  a.f.a.t.b.p.AnalysisPassImpl -   > Introduced expression grades
+2026-12-07T09:45:02,097 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #12: AnalysisPass [OK]
+2026-12-07T09:45:02,097 [main] INFO  a.f.a.i.p.PassChainExecutor - PASS #13: BoundedChecker
+2026-12-07T09:45:02,195 [main] DEBUG a.f.a.t.b.s.Z3SolverContext - Creating Z3 solver context 0
+2026-12-07T09:45:02,790 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Initializing CONSTANTS
+2026-12-07T09:45:02,985 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #0, transition #0
+2026-12-07T09:45:02,985 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:04,962 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 0: Transition #0. Is it enabled?
+2026-12-07T09:45:05,041 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 0: Transition #0 is enabled
+2026-12-07T09:45:05,041 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: Checking 39 state invariants
+2026-12-07T09:45:05,046 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 0
+2026-12-07T09:45:05,053 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 0 holds.
+2026-12-07T09:45:05,069 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 1
+2026-12-07T09:45:05,074 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 1 holds.
+2026-12-07T09:45:05,081 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 2
+2026-12-07T09:45:05,133 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 2 holds.
+2026-12-07T09:45:05,137 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 3
+2026-12-07T09:45:05,140 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 3 holds.
+2026-12-07T09:45:05,141 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 4
+2026-12-07T09:45:05,141 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 4 holds.
+2026-12-07T09:45:05,141 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 5
+2026-12-07T09:45:05,141 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 5 holds.
+2026-12-07T09:45:05,146 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 6
+2026-12-07T09:45:05,146 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 6 holds.
+2026-12-07T09:45:05,148 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 7
+2026-12-07T09:45:05,149 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 7 holds.
+2026-12-07T09:45:05,150 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 8
+2026-12-07T09:45:05,150 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 8 holds.
+2026-12-07T09:45:05,153 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 9
+2026-12-07T09:45:05,153 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 9 holds.
+2026-12-07T09:45:05,155 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 10
+2026-12-07T09:45:05,155 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 10 holds.
+2026-12-07T09:45:05,160 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 11
+2026-12-07T09:45:05,174 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 11 holds.
+2026-12-07T09:45:05,174 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 12
+2026-12-07T09:45:05,183 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 12 holds.
+2026-12-07T09:45:05,185 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 13
+2026-12-07T09:45:05,220 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 13 holds.
+2026-12-07T09:45:05,226 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 14
+2026-12-07T09:45:05,238 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 14 holds.
+2026-12-07T09:45:05,240 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 15
+2026-12-07T09:45:05,250 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 15 holds.
+2026-12-07T09:45:05,250 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 16
+2026-12-07T09:45:05,351 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 16 holds.
+2026-12-07T09:45:05,351 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 17
+2026-12-07T09:45:05,431 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 17 holds.
+2026-12-07T09:45:05,431 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 18
+2026-12-07T09:45:05,852 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 18 holds.
+2026-12-07T09:45:05,852 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 19
+2026-12-07T09:45:05,885 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 19 holds.
+2026-12-07T09:45:05,886 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 20
+2026-12-07T09:45:05,890 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 20 holds.
+2026-12-07T09:45:05,890 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 21
+2026-12-07T09:45:05,901 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 21 holds.
+2026-12-07T09:45:05,901 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 22
+2026-12-07T09:45:05,911 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 22 holds.
+2026-12-07T09:45:05,911 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 23
+2026-12-07T09:45:05,917 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 23 holds.
+2026-12-07T09:45:05,917 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 24
+2026-12-07T09:45:05,921 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 24 holds.
+2026-12-07T09:45:05,921 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 25
+2026-12-07T09:45:05,921 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 25 holds.
+2026-12-07T09:45:05,921 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 26
+2026-12-07T09:45:05,931 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 26 holds.
+2026-12-07T09:45:05,931 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 27
+2026-12-07T09:45:05,961 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 27 holds.
+2026-12-07T09:45:05,961 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 28
+2026-12-07T09:45:05,971 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 28 holds.
+2026-12-07T09:45:05,971 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 29
+2026-12-07T09:45:05,993 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 29 holds.
+2026-12-07T09:45:06,001 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 30
+2026-12-07T09:45:06,011 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 30 holds.
+2026-12-07T09:45:06,020 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 31
+2026-12-07T09:45:06,224 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 31 holds.
+2026-12-07T09:45:06,224 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 32
+2026-12-07T09:45:06,303 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 32 holds.
+2026-12-07T09:45:06,303 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 33
+2026-12-07T09:45:06,310 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 33 holds.
+2026-12-07T09:45:06,310 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 34
+2026-12-07T09:45:06,310 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 34 holds.
+2026-12-07T09:45:06,310 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 35
+2026-12-07T09:45:06,321 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 35 holds.
+2026-12-07T09:45:06,321 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 36
+2026-12-07T09:45:06,326 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 36 holds.
+2026-12-07T09:45:06,326 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 37
+2026-12-07T09:45:06,331 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 37 holds.
+2026-12-07T09:45:06,331 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 0: Checking state invariant 38
+2026-12-07T09:45:06,370 [main] INFO  a.f.a.t.b.SeqModelChecker - State 0: state invariant 38 holds.
+2026-12-07T09:45:06,371 [main] INFO  a.f.a.t.b.t.TransitionExecutorImpl - Step 0: picking a transition out of 1 transition(s)
+2026-12-07T09:45:06,371 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #0
+2026-12-07T09:45:06,371 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:06,394 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #0. Is it enabled?
+2026-12-07T09:45:06,401 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #0 is enabled
+2026-12-07T09:45:06,401 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 3 state invariants
+2026-12-07T09:45:06,401 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 10
+2026-12-07T09:45:06,401 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 10 holds.
+2026-12-07T09:45:06,401 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 19
+2026-12-07T09:45:06,421 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 19 holds.
+2026-12-07T09:45:06,430 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 37
+2026-12-07T09:45:06,431 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 37 holds.
+2026-12-07T09:45:06,431 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #1
+2026-12-07T09:45:06,431 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:06,542 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #1. Is it enabled?
+2026-12-07T09:45:06,562 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #1 is enabled
+2026-12-07T09:45:06,562 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 10 state invariants
+2026-12-07T09:45:06,562 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 0
+2026-12-07T09:45:06,573 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 0 holds.
+2026-12-07T09:45:06,576 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 4
+2026-12-07T09:45:06,577 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 4 holds.
+2026-12-07T09:45:06,577 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:06,611 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:06,611 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 16
+2026-12-07T09:45:06,742 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 16 holds.
+2026-12-07T09:45:06,748 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 18
+2026-12-07T09:45:07,166 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 18 holds.
+2026-12-07T09:45:07,170 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 20
+2026-12-07T09:45:07,180 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 20 holds.
+2026-12-07T09:45:07,180 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:45:07,497 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:45:07,500 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:45:07,611 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:45:07,611 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:45:07,621 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:45:07,621 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 38
+2026-12-07T09:45:07,695 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 38 holds.
+2026-12-07T09:45:07,695 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #2
+2026-12-07T09:45:07,695 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:07,937 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #2. Is it enabled?
+2026-12-07T09:45:07,980 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #2 is enabled
+2026-12-07T09:45:07,980 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 8 state invariants
+2026-12-07T09:45:07,980 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 0
+2026-12-07T09:45:08,011 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 0 holds.
+2026-12-07T09:45:08,013 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:08,061 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:08,061 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 16
+2026-12-07T09:45:09,415 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 16 holds.
+2026-12-07T09:45:09,420 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 18
+2026-12-07T09:45:10,850 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 18 holds.
+2026-12-07T09:45:10,854 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:45:11,140 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:45:11,140 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:45:11,321 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:45:11,324 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:45:11,330 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:45:11,330 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 38
+2026-12-07T09:45:11,441 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 38 holds.
+2026-12-07T09:45:11,441 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #3
+2026-12-07T09:45:11,441 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:11,661 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #3. Is it enabled?
+2026-12-07T09:45:11,696 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #3 is enabled
+2026-12-07T09:45:11,696 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 11 state invariants
+2026-12-07T09:45:11,700 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 0
+2026-12-07T09:45:11,720 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 0 holds.
+2026-12-07T09:45:11,721 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 1
+2026-12-07T09:45:11,743 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 1 holds.
+2026-12-07T09:45:11,743 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 2
+2026-12-07T09:45:11,932 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 2 holds.
+2026-12-07T09:45:11,932 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:12,051 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:12,053 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 16
+2026-12-07T09:45:12,790 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 16 holds.
+2026-12-07T09:45:12,792 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 17
+2026-12-07T09:45:13,782 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 17 holds.
+2026-12-07T09:45:13,782 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 18
+2026-12-07T09:45:17,020 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 18 holds.
+2026-12-07T09:45:17,024 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:45:17,643 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:45:17,646 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:45:17,877 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:45:17,880 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:45:17,881 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:45:17,881 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 38
+2026-12-07T09:45:18,121 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 38 holds.
+2026-12-07T09:45:18,131 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #4
+2026-12-07T09:45:18,131 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:18,343 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #4. Is it enabled?
+2026-12-07T09:45:18,419 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #4 is enabled
+2026-12-07T09:45:18,420 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 11 state invariants
+2026-12-07T09:45:18,420 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 0
+2026-12-07T09:45:18,446 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 0 holds.
+2026-12-07T09:45:18,449 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 1
+2026-12-07T09:45:18,461 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 1 holds.
+2026-12-07T09:45:18,461 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 2
+2026-12-07T09:45:18,730 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 2 holds.
+2026-12-07T09:45:18,730 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:18,831 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:18,831 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 16
+2026-12-07T09:45:19,495 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 16 holds.
+2026-12-07T09:45:19,500 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 17
+2026-12-07T09:45:20,515 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 17 holds.
+2026-12-07T09:45:20,522 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 18
+2026-12-07T09:45:25,150 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 18 holds.
+2026-12-07T09:45:25,151 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:45:26,542 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:45:26,551 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:45:26,850 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:45:26,851 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:45:26,860 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:45:26,860 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 38
+2026-12-07T09:45:27,101 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 38 holds.
+2026-12-07T09:45:27,105 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #5
+2026-12-07T09:45:27,105 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:27,243 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #5. Is it enabled?
+2026-12-07T09:45:27,315 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #5 is enabled
+2026-12-07T09:45:27,315 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 11 state invariants
+2026-12-07T09:45:27,315 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 0
+2026-12-07T09:45:27,345 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 0 holds.
+2026-12-07T09:45:27,345 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 5
+2026-12-07T09:45:27,345 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 5 holds.
+2026-12-07T09:45:27,345 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:27,431 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:27,436 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 14
+2026-12-07T09:45:27,492 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 14 holds.
+2026-12-07T09:45:27,492 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 16
+2026-12-07T09:45:28,819 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 16 holds.
+2026-12-07T09:45:28,820 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 18
+2026-12-07T09:45:29,834 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 18 holds.
+2026-12-07T09:45:29,839 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:45:30,456 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:45:30,460 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:45:30,596 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:45:30,601 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 33
+2026-12-07T09:45:30,606 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 33 holds.
+2026-12-07T09:45:30,610 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:45:30,618 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:45:30,620 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 38
+2026-12-07T09:45:30,750 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 38 holds.
+2026-12-07T09:45:30,750 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #6
+2026-12-07T09:45:30,750 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:31,177 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #6. Is it enabled?
+2026-12-07T09:45:31,266 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #6 is enabled
+2026-12-07T09:45:31,266 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 9 state invariants
+2026-12-07T09:45:31,266 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 0
+2026-12-07T09:45:31,307 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 0 holds.
+2026-12-07T09:45:31,309 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 7
+2026-12-07T09:45:31,337 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 7 holds.
+2026-12-07T09:45:31,341 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:31,434 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:31,439 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 16
+2026-12-07T09:45:32,590 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 16 holds.
+2026-12-07T09:45:32,591 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 18
+2026-12-07T09:45:34,964 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 18 holds.
+2026-12-07T09:45:34,964 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:45:35,430 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:45:35,436 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:45:35,760 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:45:35,761 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:45:35,770 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:45:35,770 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 38
+2026-12-07T09:45:36,086 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 38 holds.
+2026-12-07T09:45:36,090 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #7
+2026-12-07T09:45:36,090 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:36,286 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #7. Is it enabled?
+2026-12-07T09:45:36,366 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #7 is enabled
+2026-12-07T09:45:36,366 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 14 state invariants
+2026-12-07T09:45:36,366 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 0
+2026-12-07T09:45:36,402 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 0 holds.
+2026-12-07T09:45:36,402 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 1
+2026-12-07T09:45:36,431 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 1 holds.
+2026-12-07T09:45:36,437 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 2
+2026-12-07T09:45:36,710 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 2 holds.
+2026-12-07T09:45:36,712 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 8
+2026-12-07T09:45:36,712 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 8 holds.
+2026-12-07T09:45:36,716 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:36,792 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:36,792 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 15
+2026-12-07T09:45:36,825 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 15 holds.
+2026-12-07T09:45:36,830 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 16
+2026-12-07T09:45:38,306 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 16 holds.
+2026-12-07T09:45:38,310 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 17
+2026-12-07T09:45:40,681 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 17 holds.
+2026-12-07T09:45:40,690 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 18
+2026-12-07T09:45:44,823 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 18 holds.
+2026-12-07T09:45:44,823 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:45:46,047 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:45:46,050 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:45:46,264 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:45:46,264 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 34
+2026-12-07T09:45:46,275 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 34 holds.
+2026-12-07T09:45:46,280 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:45:46,281 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:45:46,289 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 38
+2026-12-07T09:45:46,494 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 38 holds.
+2026-12-07T09:45:46,500 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #8
+2026-12-07T09:45:46,500 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:46,530 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #8. Is it enabled?
+2026-12-07T09:45:46,620 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #8 is enabled
+2026-12-07T09:45:46,622 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 3 state invariants
+2026-12-07T09:45:46,622 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 11
+2026-12-07T09:45:46,677 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 11 holds.
+2026-12-07T09:45:46,680 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:46,752 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:46,756 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 36
+2026-12-07T09:45:46,761 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 36 holds.
+2026-12-07T09:45:46,769 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #9
+2026-12-07T09:45:46,769 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:46,773 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #9. Is it enabled?
+2026-12-07T09:45:46,792 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #9 is enabled
+2026-12-07T09:45:46,792 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 1 state invariants
+2026-12-07T09:45:46,792 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 3
+2026-12-07T09:45:46,800 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 3 holds.
+2026-12-07T09:45:46,803 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #10
+2026-12-07T09:45:46,803 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:46,906 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #10. Is it enabled?
+2026-12-07T09:45:46,941 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #10 is enabled
+2026-12-07T09:45:46,949 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 8 state invariants
+2026-12-07T09:45:46,949 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 1
+2026-12-07T09:45:46,968 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 1 holds.
+2026-12-07T09:45:46,970 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 2
+2026-12-07T09:45:47,175 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 2 holds.
+2026-12-07T09:45:47,181 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:47,361 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:47,361 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 17
+2026-12-07T09:45:48,384 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 17 holds.
+2026-12-07T09:45:48,390 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 18
+2026-12-07T09:45:52,616 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 18 holds.
+2026-12-07T09:45:52,623 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:45:53,392 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:45:53,392 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:45:53,732 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:45:53,738 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:45:53,742 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:45:53,749 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #11
+2026-12-07T09:45:53,749 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:53,891 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #11. Is it enabled?
+2026-12-07T09:45:54,010 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #11 is enabled
+2026-12-07T09:45:54,010 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 8 state invariants
+2026-12-07T09:45:54,010 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 1
+2026-12-07T09:45:54,042 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 1 holds.
+2026-12-07T09:45:54,042 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 2
+2026-12-07T09:45:54,206 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 2 holds.
+2026-12-07T09:45:54,210 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:54,291 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:54,297 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 17
+2026-12-07T09:45:55,080 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 17 holds.
+2026-12-07T09:45:55,082 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 18
+2026-12-07T09:45:56,350 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 18 holds.
+2026-12-07T09:45:56,350 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:45:57,240 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:45:57,242 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:45:57,598 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:45:57,601 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:45:57,610 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:45:57,614 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #12
+2026-12-07T09:45:57,614 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:45:57,755 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #12. Is it enabled?
+2026-12-07T09:45:57,834 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #12 is enabled
+2026-12-07T09:45:57,838 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 10 state invariants
+2026-12-07T09:45:57,838 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 0
+2026-12-07T09:45:57,872 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 0 holds.
+2026-12-07T09:45:57,872 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 6
+2026-12-07T09:45:57,888 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 6 holds.
+2026-12-07T09:45:57,892 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 12
+2026-12-07T09:45:57,914 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 12 holds.
+2026-12-07T09:45:57,923 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:45:58,104 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:45:58,106 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 16
+2026-12-07T09:45:58,890 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 16 holds.
+2026-12-07T09:45:58,895 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 18
+2026-12-07T09:46:00,232 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 18 holds.
+2026-12-07T09:46:00,241 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:46:01,040 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:46:01,041 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:46:01,309 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:46:01,310 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:46:01,320 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:46:01,323 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 38
+2026-12-07T09:46:01,520 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 38 holds.
+2026-12-07T09:46:01,522 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #13
+2026-12-07T09:46:01,522 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:46:01,664 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #13. Is it enabled?
+2026-12-07T09:46:01,733 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #13 is enabled
+2026-12-07T09:46:01,733 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 5 state invariants
+2026-12-07T09:46:01,733 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 13
+2026-12-07T09:46:01,831 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 13 holds.
+2026-12-07T09:46:01,835 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 23
+2026-12-07T09:46:01,844 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 23 holds.
+2026-12-07T09:46:01,844 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 31
+2026-12-07T09:46:02,433 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 31 holds.
+2026-12-07T09:46:02,441 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 32
+2026-12-07T09:46:02,931 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 32 holds.
+2026-12-07T09:46:02,931 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 35
+2026-12-07T09:46:02,950 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 35 holds.
+2026-12-07T09:46:02,951 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #14
+2026-12-07T09:46:02,951 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:46:02,972 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #14. Is it enabled?
+2026-12-07T09:46:03,031 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #14 is enabled
+2026-12-07T09:46:03,040 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 6 state invariants
+2026-12-07T09:46:03,040 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 9
+2026-12-07T09:46:03,124 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 9 holds.
+2026-12-07T09:46:03,128 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 21
+2026-12-07T09:46:03,232 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 21 holds.
+2026-12-07T09:46:03,235 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 22
+2026-12-07T09:46:03,242 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 22 holds.
+2026-12-07T09:46:03,242 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 24
+2026-12-07T09:46:03,251 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 24 holds.
+2026-12-07T09:46:03,255 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 25
+2026-12-07T09:46:03,261 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 25 holds.
+2026-12-07T09:46:03,266 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 26
+2026-12-07T09:46:03,272 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 26 holds.
+2026-12-07T09:46:03,272 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #15
+2026-12-07T09:46:03,272 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:46:03,355 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #15. Is it enabled?
+2026-12-07T09:46:03,633 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #15 is enabled
+2026-12-07T09:46:03,633 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 4 state invariants
+2026-12-07T09:46:03,633 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 27
+2026-12-07T09:46:03,661 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 27 holds.
+2026-12-07T09:46:03,661 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 28
+2026-12-07T09:46:03,680 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 28 holds.
+2026-12-07T09:46:03,682 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 29
+2026-12-07T09:46:03,772 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 29 holds.
+2026-12-07T09:46:03,774 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 30
+2026-12-07T09:46:03,940 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 30 holds.
+2026-12-07T09:46:03,949 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Step #1, transition #16
+2026-12-07T09:46:03,949 [main] DEBUG a.f.a.t.b.t.TransitionExecutorImpl - Translating to SMT
+2026-12-07T09:46:04,028 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #16. Is it enabled?
+2026-12-07T09:46:04,372 [main] DEBUG a.f.a.t.b.SeqModelChecker - Step 1: Transition #16 is enabled
+2026-12-07T09:46:04,372 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: Checking 4 state invariants
+2026-12-07T09:46:04,372 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 27
+2026-12-07T09:46:04,394 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 27 holds.
+2026-12-07T09:46:04,400 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 28
+2026-12-07T09:46:04,410 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 28 holds.
+2026-12-07T09:46:04,412 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 29
+2026-12-07T09:46:04,490 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 29 holds.
+2026-12-07T09:46:04,495 [main] DEBUG a.f.a.t.b.SeqModelChecker - State 1: Checking state invariant 30
+2026-12-07T09:46:04,582 [main] INFO  a.f.a.t.b.SeqModelChecker - State 1: state invariant 30 holds.
+2026-12-07T09:46:04,587 [main] INFO  a.f.a.t.b.t.TransitionExecutorImpl - Step 1: picking a transition out of 17 transition(s)
+2026-12-07T09:46:05,073 [main] DEBUG a.f.a.t.b.s.Z3SolverContext - Disposing Z3 solver context 0
+2026-12-07T09:46:05,127 [main] INFO  a.f.a.t.b.p.BoundedCheckerPassImpl - The outcome is: NoError
+2026-12-07T09:46:05,128 [main] DEBUG a.f.a.i.p.PassChainExecutor - PASS #13: BoundedChecker [OK]
+2026-12-07T09:46:05,128 [main] INFO  a.f.a.t.Tool$ - Checker reports no error up to computation length 1
+2026-12-07T09:46:05,132 [main] INFO  a.f.a.t.Tool$ - It took me 0 days  0 hours  1 min 38 sec
+2026-12-07T09:46:05,132 [main] INFO  a.f.a.t.Tool$ - Total time: 98.891 sec

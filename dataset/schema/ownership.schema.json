@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ownership",
+  "description": "Changes of each holder's balance or frozen amount, per chain, at each step.",
+  "type": "object",
+  "properties": {
+    "run_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Run identifier"
+    },
+    "step": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Step at which the change was observed"
+    },
+    "chain": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "A or B"
+    },
+    "holder": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Holder (h1 alice, h2 bob, h3 carol, h4 dave)"
+    },
+    "bal_before": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Balance before"
+    },
+    "bal_after": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Balance after"
+    },
+    "frz_before": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Frozen before"
+    },
+    "frz_after": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Frozen after"
+    }
+  },
+  "required": [
+    "run_id"
+  ]
+}

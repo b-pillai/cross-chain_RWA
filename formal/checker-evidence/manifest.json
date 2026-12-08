@@ -1,0 +1,710 @@
+{
+  "archive_format": 1,
+  "tools": {
+    "tlc_jar_sha256": "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88",
+    "java_version": "openjdk version \"21.0.13.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)",
+    "tlc_release": "https://github.com/tlaplus/tlaplus/releases/tag/v1.7.4",
+    "apalache_release": "https://github.com/apalache-mc/apalache/releases/tag/v0.63.0",
+    "tlc_release_sha1": "bee4a54f3ee3d4afc347c3240ec2d9e93b075104",
+    "apalache_package_sha256": "a756e96af249bf33cd7629667a49472cb26ac8227c48583da139b414834d59df",
+    "apalache_jar_sha256": "f2d43f2e279a657be50b2ecec3a013ba2915266008a2562b38412c3269347dc9"
+  },
+  "tlc": [
+    {
+      "id": "guarded-burn-three-chains",
+      "provenance": "rerun-current-source",
+      "tool_version": "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+      "command": [
+        "java",
+        "-Xmx1024m",
+        "-XX:+UseParallelGC",
+        "-cp",
+        "<tla2tools.jar>",
+        "tlc2.TLC",
+        "-workers",
+        "1",
+        "-fp",
+        "0",
+        "-config",
+        "MultiChain_G_3chains_Amounts12.cfg",
+        "RWACrossChainMulti"
+      ],
+      "working_directory": "inputs/tlc",
+      "module": "inputs/tlc/RWACrossChainMulti.tla",
+      "module_sha256": "848c2832fce62e7a9c4aeb6a634ce0c62a3c5ed00c42e98cd4cc4fa34da8a114",
+      "config": "inputs/tlc/MultiChain_G_3chains_Amounts12.cfg",
+      "config_sha256": "4d0a71465dd6be2851021faa88b1fb3c3fa57e622c6e152918d961ee31bd6f5c",
+      "wall_limit_seconds": 55,
+      "exit_code": null,
+      "verdict": "timeout",
+      "last_reported_counters": {
+        "generated": 19708,
+        "distinct": 6513,
+        "queued": 5820
+      },
+      "complete_search_depth": null,
+      "last_progress_depth": 5,
+      "log": {
+        "path": "logs/tlc/guarded-burn-three-chains.log",
+        "sha256": "5f40117f84db495fe31b29334176ac2db1bbecc2f47f18514d6d37ad8d09dd3d"
+      },
+      "bounds": {
+        "chains": 3,
+        "holders": 2,
+        "amounts": [
+          1,
+          2
+        ],
+        "auth_ids": 2,
+        "max_clock": 2,
+        "log_threshold": 4
+      }
+    },
+    {
+      "id": "guarded-lock-three-chains",
+      "provenance": "rerun-current-source",
+      "tool_version": "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+      "command": [
+        "java",
+        "-Xmx1024m",
+        "-XX:+UseParallelGC",
+        "-cp",
+        "<tla2tools.jar>",
+        "tlc2.TLC",
+        "-workers",
+        "1",
+        "-fp",
+        "0",
+        "-config",
+        "MultiChain_Lock_3chains_Amounts12.cfg",
+        "RWACrossChainMulti"
+      ],
+      "working_directory": "inputs/tlc",
+      "module": "inputs/tlc/RWACrossChainMulti.tla",
+      "module_sha256": "848c2832fce62e7a9c4aeb6a634ce0c62a3c5ed00c42e98cd4cc4fa34da8a114",
+      "config": "inputs/tlc/MultiChain_Lock_3chains_Amounts12.cfg",
+      "config_sha256": "45596199b3fc819927f5efdd1032b9ad212d5592f934a953681003dad5527475",
+      "wall_limit_seconds": 55,
+      "exit_code": null,
+      "verdict": "timeout",
+      "last_reported_counters": {
+        "generated": 21300,
+        "distinct": 6598,
+        "queued": 5740
+      },
+      "complete_search_depth": null,
+      "last_progress_depth": 5,
+      "log": {
+        "path": "logs/tlc/guarded-lock-three-chains.log",
+        "sha256": "384d9241bae4b100487077505d89a40a55ad44645b1d81379e2a5b0338b73270"
+      },
+      "bounds": {
+        "chains": 3,
+        "holders": 2,
+        "amounts": [
+          1,
+          2
+        ],
+        "auth_ids": 2,
+        "max_clock": 2,
+        "log_threshold": 4
+      }
+    },
+    {
+      "id": "guarded-burn-bounded",
+      "provenance": "rerun-current-source",
+      "tool_version": "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+      "command": [
+        "java",
+        "-Xmx1024m",
+        "-XX:+UseParallelGC",
+        "-cp",
+        "<tla2tools.jar>",
+        "tlc2.TLC",
+        "-workers",
+        "1",
+        "-fp",
+        "0",
+        "-config",
+        "GuardedSafety_Burn_2chains_1holder.cfg",
+        "RWACrossChainMulti"
+      ],
+      "working_directory": "inputs/tlc",
+      "module": "inputs/tlc/RWACrossChainMulti.tla",
+      "module_sha256": "848c2832fce62e7a9c4aeb6a634ce0c62a3c5ed00c42e98cd4cc4fa34da8a114",
+      "config": "inputs/tlc/GuardedSafety_Burn_2chains_1holder.cfg",
+      "config_sha256": "94dc3569ea2030527a56c7d68ef7c6fe42542177fd49eb5a877197bd45ca016b",
+      "wall_limit_seconds": 55,
+      "exit_code": 0,
+      "verdict": "pass",
+      "last_reported_counters": {
+        "generated": 412853,
+        "distinct": 54920,
+        "queued": 0
+      },
+      "complete_search_depth": 33,
+      "last_progress_depth": null,
+      "log": {
+        "path": "logs/tlc/guarded-burn-bounded.log",
+        "sha256": "1463d90623caabec9ce30d91e40f65ef9d587ea5faefe439e92ac25eb7274669"
+      },
+      "bounds": {
+        "chains": 2,
+        "holders": 1,
+        "amounts": [
+          1
+        ],
+        "auth_ids": 1,
+        "max_clock": 1,
+        "log_threshold": 2
+      }
+    },
+    {
+      "id": "guarded-lock-bounded",
+      "provenance": "rerun-current-source",
+      "tool_version": "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+      "command": [
+        "java",
+        "-Xmx1024m",
+        "-XX:+UseParallelGC",
+        "-cp",
+        "<tla2tools.jar>",
+        "tlc2.TLC",
+        "-workers",
+        "1",
+        "-fp",
+        "0",
+        "-config",
+        "GuardedSafety_Lock_2chains_1holder.cfg",
+        "RWACrossChainMulti"
+      ],
+      "working_directory": "inputs/tlc",
+      "module": "inputs/tlc/RWACrossChainMulti.tla",
+      "module_sha256": "848c2832fce62e7a9c4aeb6a634ce0c62a3c5ed00c42e98cd4cc4fa34da8a114",
+      "config": "inputs/tlc/GuardedSafety_Lock_2chains_1holder.cfg",
+      "config_sha256": "294e78e41fbdcc8445a9f3abb45a3a5a60a0ff8a3c7dbf0efd57d2231a288980",
+      "wall_limit_seconds": 55,
+      "exit_code": 0,
+      "verdict": "pass",
+      "last_reported_counters": {
+        "generated": 44525,
+        "distinct": 6152,
+        "queued": 0
+      },
+      "complete_search_depth": 27,
+      "last_progress_depth": null,
+      "log": {
+        "path": "logs/tlc/guarded-lock-bounded.log",
+        "sha256": "b1de457365c4426b1bd95aadbd31088cbdbde329e1470668b32420f3f935be9f"
+      },
+      "bounds": {
+        "chains": 2,
+        "holders": 1,
+        "amounts": [
+          1
+        ],
+        "auth_ids": 1,
+        "max_clock": 1,
+        "log_threshold": 2
+      }
+    },
+    {
+      "id": "guarded-liveness",
+      "provenance": "rerun-current-source",
+      "tool_version": "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+      "command": [
+        "java",
+        "-Xmx1024m",
+        "-XX:+UseParallelGC",
+        "-cp",
+        "<tla2tools.jar>",
+        "tlc2.TLC",
+        "-workers",
+        "1",
+        "-fp",
+        "0",
+        "-config",
+        "MultiChain_Lv1d_Multi.cfg",
+        "RWACrossChainMulti"
+      ],
+      "working_directory": "inputs/tlc",
+      "module": "inputs/tlc/RWACrossChainMulti.tla",
+      "module_sha256": "848c2832fce62e7a9c4aeb6a634ce0c62a3c5ed00c42e98cd4cc4fa34da8a114",
+      "config": "inputs/tlc/MultiChain_Lv1d_Multi.cfg",
+      "config_sha256": "f6576ace322bf8c8d320cd5de892618026ba14f829210aae635ae13cc2abdd7b",
+      "wall_limit_seconds": 55,
+      "exit_code": 0,
+      "verdict": "pass",
+      "last_reported_counters": {
+        "generated": 105609,
+        "distinct": 10156,
+        "queued": 0
+      },
+      "complete_search_depth": 30,
+      "last_progress_depth": null,
+      "log": {
+        "path": "logs/tlc/guarded-liveness.log",
+        "sha256": "8ccf423d72ec51d9d6f8f8127198af77f734692dcda7909396f7dcb3a925b8c2"
+      },
+      "bounds": {
+        "chains": 2,
+        "holders": 1,
+        "amounts": [
+          1
+        ],
+        "max_clock": 2,
+        "max_authorized": 1,
+        "max_nonce_per_chain": 1,
+        "state_constraint": "Lv1dConstraint",
+        "specification": "FairSpec",
+        "property": "Lv1d_Multi"
+      }
+    }
+  ],
+  "apalache_recovered": [
+    {
+      "id": "stage-a-burn-forward",
+      "provenance": "recovered-historical-transcript",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": "apalache-mc check --out-dir=<out-dir> --config=StageA_Type.cfg --length=1 RWACrossChainInductive.tla",
+      "mode": "burn",
+      "init": "InitInd_StageA",
+      "next": "ForwardNext",
+      "invariant": "IndInv_Type",
+      "length": 1,
+      "reported_start_time_local": "2026-12-07T09:44:26,235",
+      "verdict": "pass",
+      "exit_code": null,
+      "input_snapshot": null,
+      "log": {
+        "path": "logs/apalache-recovered/stage-a-burn-forward.log",
+        "sha256": "924d34422be636eb4556227b7c5e5a5cce172a898e27ee4bfaa4b6da8bd77890"
+      },
+      "bounds": {
+        "chains": 2,
+        "symbolic_log_length_per_chain": 1,
+        "transition_length": 1,
+        "basis": "historical predicates and current documentation; original input bytes unavailable"
+      }
+    },
+    {
+      "id": "stage-b-burn",
+      "provenance": "recovered-historical-transcript",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": "apalache-mc check --out-dir=<out-dir> --cinit=CInit_Burn --init=InitInd_StageB --next=Next --inv=IndInv_WFPlus --length=1 RWACrossChainInductive.tla",
+      "mode": "burn",
+      "init": "InitInd_StageB",
+      "next": "Next",
+      "invariant": "IndInv_WFPlus",
+      "length": 1,
+      "reported_start_time_local": "2026-12-07T07:21:32,567",
+      "verdict": "pass",
+      "exit_code": null,
+      "input_snapshot": null,
+      "log": {
+        "path": "logs/apalache-recovered/stage-b-burn.log",
+        "sha256": "b72eabe3ec84ee6275ed8650412d0e6afa1316f526d20cdce540b7ca8f2e5ad9"
+      },
+      "bounds": {
+        "chains": 2,
+        "symbolic_log_length_per_chain": 1,
+        "transition_length": 1,
+        "basis": "historical predicates and current documentation; original input bytes unavailable"
+      }
+    },
+    {
+      "id": "stage-b-lock",
+      "provenance": "recovered-historical-transcript",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": "apalache-mc check --out-dir=<out-dir> --config=StageB_WFPlus.cfg --length=1 RWACrossChainInductive.tla",
+      "mode": "lock",
+      "init": "InitInd_StageB",
+      "next": "Next",
+      "invariant": "IndInv_WFPlus",
+      "length": 1,
+      "reported_start_time_local": "2026-12-07T09:20:08,596",
+      "verdict": "pass",
+      "exit_code": null,
+      "input_snapshot": null,
+      "log": {
+        "path": "logs/apalache-recovered/stage-b-lock.log",
+        "sha256": "290ec4f0984de82b1f6848ac8009001c02cbc88d03259c6020b4f3fa577c9e42"
+      },
+      "bounds": {
+        "chains": 2,
+        "symbolic_log_length_per_chain": 1,
+        "transition_length": 1,
+        "basis": "historical predicates and current documentation; original input bytes unavailable"
+      }
+    },
+    {
+      "id": "stage-c-burn",
+      "provenance": "recovered-historical-transcript",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": "apalache-mc check --out-dir=<out-dir> --cinit=CInit_Burn --init=InitInd_StageC --next=Next --inv=IndInv_Accounting --length=1 RWACrossChainInductive.tla",
+      "mode": "burn",
+      "init": "InitInd_StageC",
+      "next": "Next",
+      "invariant": "IndInv_Accounting",
+      "length": 1,
+      "reported_start_time_local": "2026-12-07T07:30:46,777",
+      "verdict": "pass",
+      "exit_code": null,
+      "input_snapshot": null,
+      "log": {
+        "path": "logs/apalache-recovered/stage-c-burn.log",
+        "sha256": "1dcf8412c628f0a5ca76f66f7fea74d48d825f2c82159bed108ea3b805c328b1"
+      },
+      "bounds": {
+        "chains": 2,
+        "symbolic_log_length_per_chain": 1,
+        "transition_length": 1,
+        "basis": "historical predicates and current documentation; original input bytes unavailable"
+      }
+    },
+    {
+      "id": "stage-c-lock-delta",
+      "provenance": "recovered-historical-transcript",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": "apalache-mc check --out-dir=<out-dir> --cinit=CInit_Lock --init=InitInd_StageC --next=Next --inv=IndInv_AccountingDelta --length=1 RWACrossChainInductive.tla",
+      "mode": "lock",
+      "init": "InitInd_StageC",
+      "next": "Next",
+      "invariant": "IndInv_AccountingDelta",
+      "length": 1,
+      "reported_start_time_local": "2026-12-07T09:03:25,798",
+      "verdict": "pass",
+      "exit_code": null,
+      "input_snapshot": null,
+      "log": {
+        "path": "logs/apalache-recovered/stage-c-lock-delta.log",
+        "sha256": "ce4103d8df21a8eb322018c8c1d12eb7f97d979caa682b51b4aea63a4ecd708d"
+      },
+      "bounds": {
+        "chains": 2,
+        "symbolic_log_length_per_chain": 1,
+        "transition_length": 1,
+        "basis": "historical predicates and current documentation; original input bytes unavailable"
+      }
+    },
+    {
+      "id": "stage-c-lock-full",
+      "provenance": "recovered-historical-transcript",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": "apalache-mc check --out-dir=<out-dir> --config=StageC_Accounting.cfg --length=1 RWACrossChainInductive.tla",
+      "mode": "lock",
+      "init": "InitInd_StageC",
+      "next": "Next",
+      "invariant": "IndInv_Accounting",
+      "length": 1,
+      "reported_start_time_local": "2026-12-07T08:22:24,085",
+      "verdict": "incomplete-log",
+      "exit_code": null,
+      "input_snapshot": null,
+      "log": {
+        "path": "logs/apalache-recovered/stage-c-lock-full.log",
+        "sha256": "123c054fbf1c369fe63a528a59e767e4c085cc9d56eab1b6c407a52c2aee571a"
+      },
+      "bounds": {
+        "chains": 2,
+        "symbolic_log_length_per_chain": 1,
+        "transition_length": 1,
+        "basis": "historical predicates and current documentation; original input bytes unavailable"
+      }
+    }
+  ],
+  "apalache_current": [
+    {
+      "id": "guarded-stage-a",
+      "provenance": "rerun-current-source",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": [
+        "java",
+        "-Xmx2048m",
+        "-jar",
+        "<apalache.jar>",
+        "check",
+        "--out-dir=output",
+        "--config=StageA_Type.cfg",
+        "--length=1",
+        "RWACrossChainInductive.tla"
+      ],
+      "working_directory": "inputs/apalache",
+      "module": "inputs/apalache/RWACrossChainInductive.tla",
+      "module_sha256": "1ed9ea6458b31fefce1b24df6f301f040fd26f0081018f390e58f43693247c95",
+      "config": "inputs/apalache/StageA_Type.cfg",
+      "config_sha256": "79a734748f699cdf7fafa09a3ed4ad367616ac70e6dccf004f9ac5db7d2f9413",
+      "mode": "burn",
+      "init": "InitInd_StageA",
+      "next": "ForwardNext",
+      "invariant": "IndInv_Type",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "holders": [
+        "h1",
+        "h2"
+      ],
+      "authorization_ids": [
+        "a1",
+        "a2"
+      ],
+      "enabled_guards": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+      ],
+      "max_initial_log_entries_per_chain": 1,
+      "transition_length": 1,
+      "wall_limit_seconds": 220,
+      "verdict": "pass",
+      "exit_code": 0,
+      "checker_wall_seconds": 78.419,
+      "log": {
+        "path": "logs/apalache-current/guarded-stage-a.log",
+        "sha256": "21b932e52c10a50a1d87c36c3d55edbb2fa02bb79939eeac08cb16fec2e69123"
+      }
+    },
+    {
+      "id": "guarded-init-burn",
+      "provenance": "rerun-current-source",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": [
+        "java",
+        "-Xmx2048m",
+        "-jar",
+        "<apalache.jar>",
+        "check",
+        "--out-dir=output",
+        "--cinit=CInit_Burn",
+        "--init=Init",
+        "--next=Next",
+        "--inv=IndInv_Accounting",
+        "--length=3",
+        "RWACrossChainInductive.tla"
+      ],
+      "working_directory": "inputs/apalache",
+      "module": "inputs/apalache/RWACrossChainInductive.tla",
+      "module_sha256": "1ed9ea6458b31fefce1b24df6f301f040fd26f0081018f390e58f43693247c95",
+      "config": null,
+      "config_sha256": null,
+      "mode": "burn",
+      "init": "Init",
+      "next": "Next",
+      "invariant": "IndInv_Accounting",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "holders": [
+        "h1",
+        "h2"
+      ],
+      "authorization_ids": [
+        "a1",
+        "a2"
+      ],
+      "enabled_guards": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+      ],
+      "max_initial_log_entries_per_chain": 0,
+      "transition_length": 3,
+      "wall_limit_seconds": 220,
+      "verdict": "timeout",
+      "exit_code": null,
+      "checker_wall_seconds": null,
+      "log": {
+        "path": "logs/apalache-current/guarded-init-burn.log",
+        "sha256": "239376bf0663d0fa726420078732825695bcc10b7d2102a3d92aae5282fc0426"
+      }
+    },
+    {
+      "id": "guarded-init-lock",
+      "provenance": "rerun-current-source",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": [
+        "java",
+        "-Xmx2048m",
+        "-jar",
+        "<apalache.jar>",
+        "check",
+        "--out-dir=output",
+        "--cinit=CInit_Lock",
+        "--init=Init",
+        "--next=Next",
+        "--inv=IndInv_Accounting",
+        "--length=3",
+        "RWACrossChainInductive.tla"
+      ],
+      "working_directory": "inputs/apalache",
+      "module": "inputs/apalache/RWACrossChainInductive.tla",
+      "module_sha256": "1ed9ea6458b31fefce1b24df6f301f040fd26f0081018f390e58f43693247c95",
+      "config": null,
+      "config_sha256": null,
+      "mode": "lock",
+      "init": "Init",
+      "next": "Next",
+      "invariant": "IndInv_Accounting",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "holders": [
+        "h1",
+        "h2"
+      ],
+      "authorization_ids": [
+        "a1",
+        "a2"
+      ],
+      "enabled_guards": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+      ],
+      "max_initial_log_entries_per_chain": 0,
+      "transition_length": 3,
+      "wall_limit_seconds": 220,
+      "verdict": "timeout",
+      "exit_code": null,
+      "checker_wall_seconds": null,
+      "log": {
+        "path": "logs/apalache-current/guarded-init-lock.log",
+        "sha256": "c67fe9348151cd6e718734017817e40c11f4806c57b0ea6a43168752113c19f0"
+      }
+    },
+    {
+      "id": "guarded-init-burn-depth-two",
+      "provenance": "rerun-current-source",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": [
+        "java",
+        "-Xmx1536m",
+        "-jar",
+        "<apalache.jar>",
+        "check",
+        "--out-dir=output",
+        "--cinit=CInit_Burn",
+        "--init=Init",
+        "--next=Next",
+        "--inv=IndInv_Accounting",
+        "--length=2",
+        "RWACrossChainInductive.tla"
+      ],
+      "working_directory": "inputs/apalache",
+      "module": "inputs/apalache/RWACrossChainInductive.tla",
+      "module_sha256": "1ed9ea6458b31fefce1b24df6f301f040fd26f0081018f390e58f43693247c95",
+      "config": null,
+      "config_sha256": null,
+      "mode": "burn",
+      "init": "Init",
+      "next": "Next",
+      "invariant": "IndInv_Accounting",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "holders": [
+        "h1",
+        "h2"
+      ],
+      "authorization_ids": [
+        "a1",
+        "a2"
+      ],
+      "enabled_guards": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+      ],
+      "max_initial_log_entries_per_chain": 0,
+      "transition_length": 2,
+      "wall_limit_seconds": 150,
+      "verdict": "pass",
+      "exit_code": 0,
+      "checker_wall_seconds": 80.907,
+      "log": {
+        "path": "logs/apalache-current/guarded-init-burn-depth-two.log",
+        "sha256": "b068288a298ebb07dd80a5da4f8a48169e481767911d73d9219982ef99c701f9"
+      }
+    },
+    {
+      "id": "guarded-init-lock-depth-two",
+      "provenance": "rerun-current-source",
+      "tool_version": "0.63.0 | build: 67b8ec6",
+      "command": [
+        "java",
+        "-Xmx1536m",
+        "-jar",
+        "<apalache.jar>",
+        "check",
+        "--out-dir=output",
+        "--cinit=CInit_Lock",
+        "--init=Init",
+        "--next=Next",
+        "--inv=IndInv_Accounting",
+        "--length=2",
+        "RWACrossChainInductive.tla"
+      ],
+      "working_directory": "inputs/apalache",
+      "module": "inputs/apalache/RWACrossChainInductive.tla",
+      "module_sha256": "1ed9ea6458b31fefce1b24df6f301f040fd26f0081018f390e58f43693247c95",
+      "config": null,
+      "config_sha256": null,
+      "mode": "lock",
+      "init": "Init",
+      "next": "Next",
+      "invariant": "IndInv_Accounting",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "holders": [
+        "h1",
+        "h2"
+      ],
+      "authorization_ids": [
+        "a1",
+        "a2"
+      ],
+      "enabled_guards": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+      ],
+      "max_initial_log_entries_per_chain": 0,
+      "transition_length": 2,
+      "wall_limit_seconds": 150,
+      "verdict": "pass",
+      "exit_code": 0,
+      "checker_wall_seconds": 80.798,
+      "log": {
+        "path": "logs/apalache-current/guarded-init-lock-depth-two.log",
+        "sha256": "e071b831a9621ef98ca51bc5006eb5d400a633ac1de8e71c2a4707d058b5953e"
+      }
+    }
+  ]
+}

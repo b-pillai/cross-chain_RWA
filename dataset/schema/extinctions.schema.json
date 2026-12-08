@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "extinctions",
+  "description": "One row per redemption or cancellation.",
+  "type": "object",
+  "properties": {
+    "run_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Run identifier"
+    },
+    "exp": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Experiment"
+    },
+    "rid": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Request identifier"
+    },
+    "chain": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Chain"
+    },
+    "holder": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Holder"
+    },
+    "amount": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Amount"
+    },
+    "kind": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "redeem | cancel"
+    },
+    "ext_block": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Block of the Ext event"
+    },
+    "settle_step": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Step of successful Settle"
+    },
+    "settle_depth": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Depth of the Ext when Settle was submitted"
+    },
+    "final_status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "settled | pending | ext_reorged | settled_but_reorged | unsettleable_rid_collision (canonical request whose rid was already settled for a reorged request)"
+    }
+  },
+  "required": [
+    "run_id"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "messages",
+  "description": "One row per attestation (cross-chain message) produced by the committee.",
+  "type": "object",
+  "properties": {
+    "run_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Run identifier"
+    },
+    "msg_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Message identifier within the run"
+    },
+    "kind": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Debit | Abort | Ext | Auth"
+    },
+    "fact_chain": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Chain of the attested fact"
+    },
+    "consumer": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Chain on which it is delivered"
+    },
+    "payload": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Attested payload hash"
+    },
+    "finalised": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Finality flag in the signed attestation"
+    },
+    "signer_class": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "honest | compromised"
+    },
+    "produced_step": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Step count when produced"
+    },
+    "deliveries": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Number of delivery attempts"
+    },
+    "accepted": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Number of accepted deliveries"
+    }
+  },
+  "required": [
+    "run_id"
+  ]
+}

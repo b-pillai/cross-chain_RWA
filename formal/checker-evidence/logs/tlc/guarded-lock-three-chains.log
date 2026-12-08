@@ -1,0 +1,18 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 0 and seed 5383839381463218581 with 1 worker on 8 cores with 910MB heap and 64MB offheap memory [pid: 8128] (Windows 11 10.0 amd64, Eclipse Adoptium 21.0.13.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file RWACrossChainMulti.tla
+Parsing file <temporary-directory>\Integers.tla
+Parsing file <temporary-directory>\Sequences.tla
+Parsing file <temporary-directory>\FiniteSets.tla
+Parsing file <temporary-directory>\TLC.tla
+Parsing file <temporary-directory>\Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module RWACrossChainMulti
+Starting... (2026-12-08 06:08:20)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-08 06:08:29.
+Progress(5) at 2026-12-08 06:08:32: 21,300 states generated (21,300 s/min), 6,598 distinct states found (6,598 ds/min), 5,740 states left on queue.

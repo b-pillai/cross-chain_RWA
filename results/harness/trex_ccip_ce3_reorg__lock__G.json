@@ -1,0 +1,205 @@
+{
+  "scenario": "trex_ccip_ce3_reorg",
+  "mode": "lock",
+  "config": "G",
+  "k_final": 3,
+  "wall_seconds": 1.688,
+  "steps": [
+    {
+      "step": "TREX IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 633,
+        "B": 499,
+        "R": 439
+      }
+    },
+    {
+      "step": "CCIP debit A->B alice->bob 60",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 40,
+      "inFlight": 60,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 634,
+        "B": 499,
+        "R": 439
+      }
+    },
+    {
+      "step": "CCIP credit on B (finalised)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 637,
+        "B": 501,
+        "R": 439
+      }
+    },
+    {
+      "step": "TREX redeem 40 on A at depth 0 (tentative)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 0,
+      "pending": 40,
+      "wrappedB": 60,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 60,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 638,
+        "B": 501,
+        "R": 439
+      }
+    },
+    {
+      "step": "Registry settles on tentative evidence",
+      "outcome": "reverted: NotFinal",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 0,
+      "pending": 40,
+      "wrappedB": 60,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 60,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 638,
+        "B": 501,
+        "R": 439
+      }
+    },
+    {
+      "step": "Reorg_A: revert to pre-redemption snapshot, mine 4",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 641,
+        "B": 501,
+        "R": 439
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116962,
+      "block": 436
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 143733,
+      "block": 633
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 417398,
+      "block": 634
+    },
+    {
+      "step": "CCIP credit on B (final=True)",
+      "gasUsed": 143703,
+      "block": 501
+    },
+    {
+      "step": "Redeem on A",
+      "gasUsed": 87331,
+      "block": 638
+    }
+  ],
+  "final": {
+    "step": "Reorg_A: revert to pre-redemption snapshot, mine 4",
+    "outcome": "ok",
+    "Out": 100,
+    "E": 100,
+    "U": 0,
+    "holders": 100,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 60,
+    "escrowA": 60,
+    "bridgeB": 0,
+    "supA": 100,
+    "supB": 60,
+    "I1": true,
+    "I1eq": true,
+    "J": true,
+    "J_bridge": true,
+    "heights": {
+      "A": 641,
+      "B": 501,
+      "R": 439
+    }
+  },
+  "adapter": "ccip"
+}

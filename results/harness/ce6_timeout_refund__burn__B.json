@@ -1,0 +1,151 @@
+{
+  "scenario": "ce6_timeout_refund",
+  "mode": "burn",
+  "config": "B",
+  "k_final": 3,
+  "wall_seconds": 0.9,
+  "steps": [
+    {
+      "step": "IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 416,
+        "B": 323,
+        "R": 279
+      }
+    },
+    {
+      "step": "Debit A->B 100 (finalised, deadline=+10s)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 0,
+      "inFlight": 100,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 420,
+        "B": 323,
+        "R": 279
+      }
+    },
+    {
+      "step": "Source refundOnTimeout without Abort evidence",
+      "outcome": "reverted: WrongEvidence",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 0,
+      "inFlight": 100,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 421,
+        "B": 323,
+        "R": 279
+      }
+    },
+    {
+      "step": "Relayer delivers Debit attestation on B",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 100,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 0,
+      "supB": 100,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 421,
+        "B": 324,
+        "R": 279
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116926,
+      "block": 276
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 129823,
+      "block": 416
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 109902,
+      "block": 417
+    },
+    {
+      "step": "Credit on B (finalised=True)",
+      "gasUsed": 184054,
+      "block": 324
+    }
+  ],
+  "final": {
+    "step": "Relayer delivers Debit attestation on B",
+    "outcome": "ok",
+    "Out": 100,
+    "E": 100,
+    "U": 0,
+    "holders": 100,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 100,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 0,
+    "supB": 100,
+    "I1": true,
+    "I1eq": true,
+    "J": null,
+    "J_bridge": true,
+    "heights": {
+      "A": 421,
+      "B": 324,
+      "R": 279
+    }
+  }
+}

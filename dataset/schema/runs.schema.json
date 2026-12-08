@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "runs",
+  "description": "One row per experimental run (one seeded workload on one mode x configuration).",
+  "type": "object",
+  "properties": {
+    "run_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Unique run identifier: <exp>/<scenario>/<mode>/<config>/<param-hash>/r<rep>"
+    },
+    "exp": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Experiment identifier E1..E11"
+    },
+    "scenario": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Scenario or sub-scenario within the experiment"
+    },
+    "mode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Bridge mode: lock (lock-and-mint) or burn (burn-and-mint)"
+    },
+    "config": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Guard configuration: G, B, or G-minus-Gi"
+    },
+    "guards": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Guard bit mask (G1=1, G2=2, G3=4, G4=8, G5=16, G6=32, G7=64)"
+    },
+    "seed": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Workload seed; independent of config, so configurations are paired"
+    },
+    "rep": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Repetition index"
+    },
+    "params": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "JSON object of the experiment's independent variables for this run"
+    },
+    "k_final": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Finality rule used by the honest attester (confirmations)"
+    },
+    "n_steps": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Number of recorded steps"
+    },
+    "n_tx_ok": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Successful transactions"
+    },
+    "n_reverted": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Reverted transactions"
+    },
+    "n_attack": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Steps labelled intent=attack"
+    },
+    "n_attack_success": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Attack steps whose transaction succeeded"
+    },
+    "any_violation": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "True if any invariant failed at any step"
+    },
+    "first_violation_step": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Step at which the first invariant failure was observed (empty if none)"
+    },
+    "violated": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Pipe-separated list of invariants that failed at some step"
+    },
+    "max_excess": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Maximum of Out - E over all steps"
+    },
+    "final_Out": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Outstanding claims Out at the end of the run"
+    },
+    "final_E": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Registry entitlement E at the end of the run"
+    },
+    "final_U": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Authorised-but-unminted U at the end of the run"
+    },
+    "final_excess": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Out - E at the end of the run"
+    },
+    "in_model": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "False if the run deliberately violates a model assumption (T1/T2)"
+    },
+    "wall_s": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Wall-clock duration of the run on the local testbed (seconds)"
+    }
+  },
+  "required": [
+    "run_id"
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "steps",
+  "description": "One row per action (transaction, attester refusal, reorganisation) with the claim state observed immediately afterwards.",
+  "type": "object",
+  "properties": {
+    "run_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Run identifier"
+    },
+    "exp": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Experiment"
+    },
+    "step": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Step index within the run"
+    },
+    "sim_time": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Simulated clock (unix seconds) shared by the chains"
+    },
+    "chain": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Chain on which the action executed: A, B or R (registry ledger)"
+    },
+    "actor": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Account index of the sender (a0 admin/issuer/relayer, a1-a4 holders)"
+    },
+    "action": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Model action, e.g. Debit, Credit, Abort, Refund, RefundTimeout, Redeem, Settle, MintAuthorised, MintByRole, Freeze, ForcedTransfer, Recover, reorg"
+    },
+    "intent": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "honest | fault (injected failure or operator error) | attack (adversarial action)"
+    },
+    "fault": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Injected fault or attack label and parameters"
+    },
+    "msg_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Attestation (cross-chain message) delivered by this step, if any"
+    },
+    "status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ok | reverted | refused (honest attester refused to attest)"
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Decoded custom error or refusal reason"
+    },
+    "tx_hash": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Transaction hash"
+    },
+    "block": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Block number of the transaction"
+    },
+    "gas_used": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Gas used by the transaction"
+    },
+    "wall_ms": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Submission-to-receipt time on the local node (ms)"
+    },
+    "Out": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Outstanding claims (Stage 2, Definition 4)"
+    },
+    "E": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Registry entitlement (Definition 5)"
+    },
+    "U": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Authorised but unminted (Definition 6)"
+    },
+    "holders_total": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Sum of investor balances on A and B"
+    },
+    "in_flight": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Sum of amounts of in-flight transfers (Definition 2, descriptor set semantics)"
+    },
+    "pending": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Sum of amounts of pending extinctions (Definition 3)"
+    },
+    "escrow_A": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Balance of the bridge account on A"
+    },
+    "wrapped_B": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Investor balances on B"
+    },
+    "bridge_B": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Balance of the bridge account on B"
+    },
+    "sup_A": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "totalSupply on A"
+    },
+    "sup_B": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "totalSupply on B"
+    },
+    "excess": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Out - E"
+    },
+    "I1": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Out <= E"
+    },
+    "I1eq": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Out + U == E"
+    },
+    "I2": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "At most one Debit and one Credit per transfer identifier"
+    },
+    "I3": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "No descriptor both credited and refunded"
+    },
+    "W3": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Every settled extinction is present on its chain"
+    },
+    "J": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Bridge accounting: lock mode J identity; burn mode both bridge accounts empty"
+    },
+    "J_bridge": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Conventional bridge-flow monitor: J in lock mode; net flow == -in_flight in burn mode"
+    },
+    "frz_ok": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Frozen amount never exceeds balance"
+    },
+    "h_A": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Height of chain A"
+    },
+    "h_B": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Height of chain B"
+    }
+  },
+  "required": [
+    "run_id"
+  ]
+}

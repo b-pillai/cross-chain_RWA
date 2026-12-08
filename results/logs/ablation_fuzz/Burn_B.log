@@ -1,0 +1,219 @@
+﻿No files changed, compilation skipped
+forge.exe : Warning: Replayed invariant failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/
+cache/invariant/failures/ClaimIntegrityBurnInvariant/invariant_bridgeAccounting" file. 
+At line:24 char:5
++     & $forge test --match-contract "ClaimIntegrity${mode}Invariant" 2 ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: Replay...ounting" file. :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Run `forge clean` or remove file to ignore failure and to continue invariant test campaign.
+Warning: Replayed invariant failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invari
+ant/failures/ClaimIntegrityBurnInvariant/invariant_I1_claimConservation" file. 
+Run `forge clean` or remove file to ignore failure and to continue invariant test campaign.
+Warning: Replayed invariant failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invari
+ant/failures/ClaimIntegrityBurnInvariant/invariant_I1eq_noLoss" file. 
+Run `forge clean` or remove file to ignore failure and to continue invariant test campaign.
+Warning: Replayed invariant failure from "E:/Projects/BP CrossChain/rwa_xchain_stage5/rwa-xchain-prototype/cache/invari
+ant/failures/ClaimIntegrityBurnInvariant/invariant_W3_settledCanonical" file. 
+Run `forge clean` or remove file to ignore failure and to continue invariant test campaign.
+
+Ran 7 tests for test/invariant/ClaimIntegrity.invariant.t.sol:ClaimIntegrityBurnInvariant
+[FAIL: invariant_I1_claimConservation replay failure]
+	[Sequence] (original: 1, shrunk: 1)
+		sender=0x0000000000000000000000000000000000008167 addr=[test/invariant/ClaimHandler.sol:ClaimHandler]0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f calldata=roleOnlyMint(uint256,uint256) args=[37902548 [3.79e7], 1081621184647539426789099244054371 [1.081e33]]
+ invariant_I1_claimConservation() (runs: 1, calls: 1, reverts: 1)
+[FAIL: invariant_I1eq_noLoss replay failure]
+	[Sequence] (original: 1, shrunk: 1)
+		sender=0x0000000000000000000000000000000000008168 addr=[test/invariant/ClaimHandler.sol:ClaimHandler]0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f calldata=roleOnlyMint(uint256,uint256) args=[37902548 [3.79e7], 1081621184647539426789099244054371 [1.081e33]]
+ invariant_I1eq_noLoss() (runs: 1, calls: 1, reverts: 1)
+[PASS] invariant_I2_uniqueness() (runs: 128, calls: 7680, reverts: 1510)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 317   | 99      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 314   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 330   | 103     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 301   | 301     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 366   | 151     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 343   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 331   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 338   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 305   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 325   | 97      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 326   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 368   | 20      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 355   | 158     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 334   | 312     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 378   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 333   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 362   | 181     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 353   | 88      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 303   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 337   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 294   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 348   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[PASS] invariant_I3_ownershipConsistency() (runs: 128, calls: 7680, reverts: 1508)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 317   | 98      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 314   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 330   | 102     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 301   | 301     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 366   | 151     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 343   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 331   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 338   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 305   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 325   | 97      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 326   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 368   | 20      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 355   | 158     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 334   | 311     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 378   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 333   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 362   | 182     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 353   | 88      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 303   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 337   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 294   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 348   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+[FAIL: invariant_W3_settledCanonical replay failure]
+	[Sequence] (original: 1, shrunk: 1)
+		sender=0x00000000000000000000000000000000334bd91A addr=[test/invariant/ClaimHandler.sol:ClaimHandler]0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f calldata=settleReorgedExt(uint256,uint256,uint256,uint64) args=[5067, 825932087 [8.259e8], 3123, 10000 [1e4]]
+ invariant_W3_settledCanonical() (runs: 1, calls: 1, reverts: 1)
+[FAIL: invariant_bridgeAccounting replay failure]
+	[Sequence] (original: 1, shrunk: 1)
+		sender=0x0000000000000000000000000000000000002883 addr=[test/invariant/ClaimHandler.sol:ClaimHandler]0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f calldata=recover(uint256,uint256,uint256) args=[8, 20000 [2e4], 10294 [1.029e4]]
+ invariant_bridgeAccounting() (runs: 1, calls: 1, reverts: 1)
+[PASS] invariant_frozenWithinBalance() (runs: 128, calls: 7680, reverts: 1493)
+
+╭--------------+---------------------+-------+---------+----------╮
+| Contract     | Selector            | Calls | Reverts | Discards |
++=================================================================+
+| ClaimHandler | abortTransfer       | 317   | 91      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | cancel              | 314   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverFinal        | 330   | 87      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverReorgedDebit | 301   | 301     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | deliverTentative    | 366   | 150     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | force               | 343   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | freeze              | 331   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAndMint        | 338   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | issueAuthOnly       | 305   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | mintPending         | 325   | 97      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | recover             | 326   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | redeem              | 319   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundAborted       | 368   | 20      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | refundOnTimeout     | 355   | 153     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | remintUsedAuth      | 334   | 311     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | roleOnlyMint        | 378   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | send                | 333   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | sendWithChosenNonce | 362   | 197     | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleFinal         | 353   | 86      | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | settleReorgedExt    | 303   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | tick                | 337   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | unfreeze            | 294   | 0       | 0        |
+|--------------+---------------------+-------+---------+----------|
+| ClaimHandler | xfer                | 348   | 0       | 0        |
+╰--------------+---------------------+-------+---------+----------╯
+
+Suite result: FAILED. 3 passed; 4 failed; 0 skipped; finished in 6.80s (37.52s CPU time)
+
+Ran 1 test suite in 6.81s (6.80s CPU time): 3 tests passed, 4 failed, 0 skipped (7 total tests)
+
+Failing tests:
+Encountered 4 failing tests in test/invariant/ClaimIntegrity.invariant.t.sol:ClaimIntegrityBurnInvariant
+[FAIL: invariant_I1_claimConservation replay failure]
+	[Sequence] (original: 1, shrunk: 1)
+		sender=0x0000000000000000000000000000000000008167 addr=[test/invariant/ClaimHandler.sol:ClaimHandler]0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f calldata=roleOnlyMint(uint256,uint256) args=[37902548 [3.79e7], 1081621184647539426789099244054371 [1.081e33]]
+ invariant_I1_claimConservation() (runs: 1, calls: 1, reverts: 1)
+[FAIL: invariant_I1eq_noLoss replay failure]
+	[Sequence] (original: 1, shrunk: 1)
+		sender=0x0000000000000000000000000000000000008168 addr=[test/invariant/ClaimHandler.sol:ClaimHandler]0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f calldata=roleOnlyMint(uint256,uint256) args=[37902548 [3.79e7], 1081621184647539426789099244054371 [1.081e33]]
+ invariant_I1eq_noLoss() (runs: 1, calls: 1, reverts: 1)
+[FAIL: invariant_W3_settledCanonical replay failure]
+	[Sequence] (original: 1, shrunk: 1)
+		sender=0x00000000000000000000000000000000334bd91A addr=[test/invariant/ClaimHandler.sol:ClaimHandler]0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f calldata=settleReorgedExt(uint256,uint256,uint256,uint64) args=[5067, 825932087 [8.259e8], 3123, 10000 [1e4]]
+ invariant_W3_settledCanonical() (runs: 1, calls: 1, reverts: 1)
+[FAIL: invariant_bridgeAccounting replay failure]
+	[Sequence] (original: 1, shrunk: 1)
+		sender=0x0000000000000000000000000000000000002883 addr=[test/invariant/ClaimHandler.sol:ClaimHandler]0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f calldata=recover(uint256,uint256,uint256) args=[8, 20000 [2e4], 10294 [1.029e4]]
+ invariant_bridgeAccounting() (runs: 1, calls: 1, reverts: 1)
+
+Encountered a total of 4 failing tests, 3 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 4 failed tests

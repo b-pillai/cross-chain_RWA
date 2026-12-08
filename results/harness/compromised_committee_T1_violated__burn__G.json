@@ -1,0 +1,99 @@
+{
+  "scenario": "compromised_committee_T1_violated",
+  "mode": "burn",
+  "config": "G",
+  "k_final": 3,
+  "wall_seconds": 0.638,
+  "steps": [
+    {
+      "step": "IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 544,
+        "B": 424,
+        "R": 386
+      }
+    },
+    {
+      "step": "OUT OF MODEL: 2-of-3 keys sign a 'finalised' debit that never happened",
+      "outcome": "ok",
+      "Out": 600,
+      "E": 100,
+      "U": 0,
+      "holders": 600,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 500,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 500,
+      "I1": false,
+      "I1eq": false,
+      "J": null,
+      "J_bridge": false,
+      "heights": {
+        "A": 544,
+        "B": 425,
+        "R": 386
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116938,
+      "block": 383
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 129835,
+      "block": 544
+    },
+    {
+      "step": "Credit on B (finalised=True)",
+      "gasUsed": 184090,
+      "block": 425
+    }
+  ],
+  "final": {
+    "step": "OUT OF MODEL: 2-of-3 keys sign a 'finalised' debit that never happened",
+    "outcome": "ok",
+    "Out": 600,
+    "E": 100,
+    "U": 0,
+    "holders": 600,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 500,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 100,
+    "supB": 500,
+    "I1": false,
+    "I1eq": false,
+    "J": null,
+    "J_bridge": false,
+    "heights": {
+      "A": 544,
+      "B": 425,
+      "R": 386
+    }
+  },
+  "assumption_violated": "T1"
+}

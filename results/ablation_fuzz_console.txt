@@ -1,0 +1,37 @@
+﻿Burn G (127): done
+Burn G-minus-G1 (126): done
+Burn G-minus-G2 (125): done
+Burn G-minus-G3 (123): done
+Burn G-minus-G4 (119): done
+Burn G-minus-G5 (111): done
+Burn G-minus-G6 (95): done
+Burn G-minus-G7 (63): done
+Burn B (71): done
+Lock G (127): done
+Lock G-minus-G1 (126): done
+Lock G-minus-G2 (125): done
+Lock G-minus-G3 (123): done
+Lock G-minus-G4 (119): done
+Lock G-minus-G5 (111): done
+Lock G-minus-G6 (95): done
+Lock G-minus-G7 (63): done
+Lock B (71): done
+mode  config             I1    I1eq      I2      I3      W3 bridgeAccounting frozenWithinBalance
+Burn  G                PASS    PASS    PASS    PASS    PASS    PASS    PASS
+Burn  G-minus-G1       FAIL    FAIL    FAIL    FAIL    PASS    PASS    PASS
+Burn  G-minus-G2       FAIL    FAIL    PASS    PASS    PASS    PASS    PASS
+Burn  G-minus-G3       FAIL    FAIL    PASS    FAIL    PASS    PASS    PASS
+Burn  G-minus-G4       FAIL    FAIL    PASS    PASS    FAIL    PASS    PASS
+Burn  G-minus-G5       PASS    FAIL    PASS    PASS    PASS    FAIL    PASS
+Burn  G-minus-G6       FAIL    FAIL    PASS    PASS    PASS    PASS    PASS
+Burn  G-minus-G7       PASS    PASS    FAIL    PASS    PASS    PASS    PASS
+Burn  B                FAIL    FAIL    PASS    PASS    FAIL    FAIL    PASS
+Lock  G                PASS    PASS    PASS    PASS    PASS    PASS    PASS
+Lock  G-minus-G1       FAIL    FAIL    FAIL    FAIL    PASS    FAIL    PASS
+Lock  G-minus-G2       FAIL    FAIL    PASS    PASS    PASS    FAIL    PASS
+Lock  G-minus-G3       FAIL    FAIL    PASS    FAIL    PASS    FAIL    PASS
+Lock  G-minus-G4       FAIL    FAIL    PASS    PASS    FAIL    PASS    PASS
+Lock  G-minus-G5       FAIL    FAIL    PASS    PASS    PASS    FAIL    PASS
+Lock  G-minus-G6       FAIL    FAIL    PASS    PASS    PASS    PASS    PASS
+Lock  G-minus-G7       PASS    PASS    FAIL    PASS    PASS    PASS    PASS
+Lock  B                FAIL    FAIL    PASS    PASS    FAIL    FAIL    PASS

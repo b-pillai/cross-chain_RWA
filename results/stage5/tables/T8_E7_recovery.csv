@@ -1,0 +1,25 @@
+kind,outage_x_DL,mode,config,transfers,credited,refunded,credited_and_refunded,double_claim_pct_[95%CI],median_time_to_first_terminal_s_[95%CI],recovery_gas_per_refunded_transfer
+destination_reject,0.0,burn,G,60,0,60,0,"0.0 [0.0, 6.0]","660 [660, 660]",188055.0
+relayer_outage,0.5,burn,G,60,60,0,0,"0.0 [0.0, 6.0]","300 [300, 300]",0.0
+relayer_outage,1.5,burn,G,60,60,0,0,"0.0 [0.0, 6.0]","900 [900, 900]",0.0
+relayer_outage,3.0,burn,G,60,60,0,0,"0.0 [0.0, 6.0]","1800 [1800, 1800]",0.0
+destination_reject,0.0,burn,B,60,0,60,0,"0.0 [0.0, 6.0]","660 [660, 660]",188052.0
+relayer_outage,0.5,burn,B,60,60,0,0,"0.0 [0.0, 6.0]","300 [300, 300]",0.0
+relayer_outage,1.5,burn,B,60,60,0,0,"0.0 [0.0, 6.0]","900 [900, 900]",0.0
+relayer_outage,3.0,burn,B,60,60,0,0,"0.0 [0.0, 6.0]","1800 [1800, 1800]",0.0
+destination_reject,0.0,burn,G-minus-G3,60,0,0,60,"100.0 [94.0, 100.0]","660 [660, 660]",76438.0
+relayer_outage,0.5,burn,G-minus-G3,60,60,0,0,"0.0 [0.0, 6.0]","300 [300, 300]",0.0
+relayer_outage,1.5,burn,G-minus-G3,60,0,0,60,"100.0 [94.0, 100.0]","660 [660, 660]",76439.0
+relayer_outage,3.0,burn,G-minus-G3,60,0,0,60,"100.0 [94.0, 100.0]","660 [660, 660]",76439.0
+destination_reject,0.0,lock,G,60,0,60,0,"0.0 [0.0, 6.0]","660 [660, 660]",188176.0
+relayer_outage,0.5,lock,G,60,60,0,0,"0.0 [0.0, 6.0]","300 [300, 300]",0.0
+relayer_outage,1.5,lock,G,60,60,0,0,"0.0 [0.0, 6.0]","900 [900, 900]",0.0
+relayer_outage,3.0,lock,G,60,60,0,0,"0.0 [0.0, 6.0]","1800 [1800, 1800]",0.0
+destination_reject,0.0,lock,B,60,0,60,0,"0.0 [0.0, 6.0]","660 [660, 660]",188178.0
+relayer_outage,0.5,lock,B,60,60,0,0,"0.0 [0.0, 6.0]","300 [300, 300]",0.0
+relayer_outage,1.5,lock,B,60,60,0,0,"0.0 [0.0, 6.0]","900 [900, 900]",0.0
+relayer_outage,3.0,lock,B,60,60,0,0,"0.0 [0.0, 6.0]","1800 [1800, 1800]",0.0
+destination_reject,0.0,lock,G-minus-G3,60,0,0,60,"100.0 [94.0, 100.0]","660 [660, 660]",76559.0
+relayer_outage,0.5,lock,G-minus-G3,60,60,0,0,"0.0 [0.0, 6.0]","300 [300, 300]",0.0
+relayer_outage,1.5,lock,G-minus-G3,60,0,0,60,"100.0 [94.0, 100.0]","660 [660, 660]",76568.0
+relayer_outage,3.0,lock,G-minus-G3,60,0,0,60,"100.0 [94.0, 100.0]","660 [660, 660]",76597.0

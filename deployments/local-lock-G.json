@@ -1,0 +1,20 @@
+{
+  "mode": "lock",
+  "config": "G",
+  "guards": 127,
+  "chainTags": {
+    "R": 1000,
+    "A": 1001,
+    "B": 1002
+  },
+  "addresses": {
+    "vR": "0x8A791620dd6260079BF849Dc5567aDC3F2FdC318",
+    "reg": "0x610178dA211FEF7D417bC0e6FeD39F05609AD788",
+    "vA": "0x0DCd1Bf9A1b36cE34237eEaFef220932846BCD82",
+    "tA": "0x9A676e781A523b5d0C0e43731313A708CB607508",
+    "bA": "0x0B306BF915C4d645ff596e518fAf3F9669b97016",
+    "vB": "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
+    "tB": "0x0DCd1Bf9A1b36cE34237eEaFef220932846BCD82",
+    "bB": "0x9A676e781A523b5d0C0e43731313A708CB607508"
+  }
+}

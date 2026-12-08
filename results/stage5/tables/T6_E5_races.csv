@@ -1,0 +1,9 @@
+mode,config,runs,runs_with_reorg,settled_but_reorged,unsettleable_rid_collision,runs_with_retry,retry_accepted,race_second_op_accepted,violating_runs,violation_pct_[95%CI]
+burn,G,20,9,0,0,11,0,0,0,"0.0 [0.0, 16.1]"
+burn,B,20,9,9,0,11,11,0,16,"80.0 [58.4, 91.9]"
+burn,G-minus-G4,20,9,9,0,11,0,0,9,"45.0 [25.8, 65.8]"
+burn,G-minus-G6,20,9,0,0,11,11,0,11,"55.0 [34.2, 74.2]"
+lock,G,20,10,0,0,8,0,0,0,"0.0 [0.0, 16.1]"
+lock,B,20,10,10,0,8,8,0,15,"75.0 [53.1, 88.8]"
+lock,G-minus-G4,20,10,10,0,8,0,0,10,"50.0 [29.9, 70.1]"
+lock,G-minus-G6,20,10,0,0,8,8,0,8,"40.0 [21.9, 61.3]"

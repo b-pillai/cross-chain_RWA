@@ -1,0 +1,183 @@
+Compiling 60 files with Solc 0.8.24
+Solc 0.8.24 finished in 20.61s
+Compiler run successful!
+test/integration/Adapters.t.sol
+  AdaptersTest
+    test_H1_TREX_CCIP_lockAndMint_CE3_J_holds_I1_violates
+    test_H1_TREX_CCIP_lockAndMint_CE5_J_holds_I1_violates
+    test_H1_TREX_LayerZero_burnAndMint_CE3_Jburn_holds_I1_violates
+    test_H1_TREX_LayerZero_burnAndMint_CE5_Jburn_holds_I1_violates
+    test_TREX_Adapters_Prop4_debitWithNonce_blockedInG
+    test_TREX_CCIP_Prop4_NOT_G7_stuckTransfer
+    test_TREX_CCIP_ablations_reproduce_CE4_and_CE5
+    test_TREX_CCIP_fullLifecycle_and_G5_G6_guards
+    test_TREX_LayerZero_Prop4_NOT_G7_stuckTransfer
+    test_TREX_LayerZero_fullLifecycle_and_G1_G2_G3
+
+test/integration/Counterexamples.t.sol
+  CounterexamplesBurnTest
+    test_CE1_replay_blockedInBaselineAndG
+    test_CE1_replay_violatesInUnguardedBaseline
+    test_CE1_replay_violatesWithoutG1
+    test_CE2_prematureCredit_blockedInBaselineAndG
+    test_CE2_prematureCredit_violatesInUnguardedBaseline
+    test_CE2_prematureCredit_violatesWithoutG2
+    test_CE3_blockedInG
+    test_CE3_violatesInBaseline
+    test_CE3_violatesInUnguardedBaseline
+    test_CE3_violatesWithoutG4
+    test_CE4analogue_burn_withoutG5
+    test_CE5_blockedInG
+    test_CE5_burn_silentUnderJ_burn
+    test_CE5_shortest_violatesInUnguardedAndBaseline
+    test_CE5_shortest_violatesWithoutG6
+    test_CE5_unrecordedRegistrarSignature_blockedInG
+    test_CE6_blockedInBaselineAndG
+    test_CE6_timeoutRefund_violatesInUnguardedBaseline
+    test_CE6_timeoutRefund_violatesWithoutG3
+    test_Prop4_blockedInBaselineAndG
+    test_Prop4_noLoss_violatesInUnguardedBaseline
+    test_Prop4_noLoss_violatesWithoutG7
+    test_Prop4_stuckTransfer_withoutG7
+
+  CounterexamplesLockTest
+    test_CE1_replay_blockedInBaselineAndG
+    test_CE1_replay_violatesInUnguardedBaseline
+    test_CE1_replay_violatesWithoutG1
+    test_CE2_prematureCredit_blockedInBaselineAndG
+    test_CE2_prematureCredit_violatesInUnguardedBaseline
+    test_CE2_prematureCredit_violatesWithoutG2
+    test_CE3_blockedInG
+    test_CE3_violatesInBaseline
+    test_CE3_violatesInUnguardedBaseline
+    test_CE3_violatesWithoutG4
+    test_CE4_blockedInG
+    test_CE4_inFlight_withoutG5
+    test_CE4_violatesInBaseline
+    test_CE4_violatesInUnguardedBaseline
+    test_CE4_violatesWithoutG5
+    test_CE5_blockedInG
+    test_CE5_fullShape_blockedInG
+    test_CE5_shortest_violatesInUnguardedAndBaseline
+    test_CE5_shortest_violatesWithoutG6
+    test_CE5_unrecordedRegistrarSignature_blockedInG
+    test_CE5_violatesInBaseline
+    test_CE5_violatesInUnguardedBaseline
+    test_CE5_violatesWithoutG6
+    test_CE6_blockedInBaselineAndG
+    test_CE6_timeoutRefund_violatesInUnguardedBaseline
+    test_CE6_timeoutRefund_violatesWithoutG3
+    test_Prop4_blockedInBaselineAndG
+    test_Prop4_noLoss_violatesInUnguardedBaseline
+    test_Prop4_noLoss_violatesWithoutG7
+    test_Prop4_stuckTransfer_withoutG7
+
+test/integration/Lifecycle.t.sol
+  LifecycleBurnTest
+    test_concurrentTransfersOutOfOrder
+    test_creditAbortExclusive
+    test_freezeDuringSettlement
+    test_fullLifecycle
+    test_inFlightFreezeBoundsArrivingUnits
+    test_redeemOnSecondaryChain
+    test_transferRedemptionRace
+
+  LifecycleLockTest
+    test_concurrentTransfersOutOfOrder
+    test_creditAbortExclusive
+    test_freezeDuringSettlement
+    test_fullLifecycle
+    test_inFlightFreezeBoundsArrivingUnits
+    test_prop1_supplySumOvercounts
+    test_transferRedemptionRace
+
+test/integration/RQ4Cost.t.sol
+  RQ4CostTest
+    test_RQ4_batchMintAmortization_reducesPerHolderG6Cost
+    test_RQ4_gasDelta_U_vs_B_vs_G_lockAndBurn
+
+test/invariant/ClaimIntegrity.invariant.t.sol
+  ClaimIntegrityBurnInvariant
+    invariant_I1_claimConservation
+    invariant_I1eq_noLoss
+    invariant_I2_uniqueness
+    invariant_I3_ownershipConsistency
+    invariant_W3_settledCanonical
+    invariant_bridgeAccounting
+    invariant_frozenWithinBalance
+
+  ClaimIntegrityLockInvariant
+    invariant_I1_claimConservation
+    invariant_I1eq_noLoss
+    invariant_I2_uniqueness
+    invariant_I3_ownershipConsistency
+    invariant_W3_settledCanonical
+    invariant_bridgeAccounting
+    invariant_frozenWithinBalance
+
+test/unit/AttestationVerifier.t.sol
+  AttestationVerifierTest
+    test_acceptsThresholdSignatures
+    test_committeeRotation
+    test_domainSeparation
+    test_finalityFlagIsSigned
+    test_rejectsBelowThreshold
+    test_rejectsDuplicateSigner
+    test_rejectsNonMember
+
+test/unit/AuthoritativeRegistry.t.sol
+  AuthoritativeRegistryTest
+    test_G4_rejectsTentativeEvidence
+    test_holderViewIsNotConsulted
+    test_issueAuthBatchRecordsEntitlement
+    test_issueAuthIncreasesEntitlement
+    test_issueAuthMerkleBatchComputesRoot
+    test_issueAuthRequiresFreshAlpha
+    test_issueAuthRequiresIssuerRole
+    test_reorgNonceRollbackAllowsDistinctRequestWithSameRid
+    test_settleFinalisedExtinction
+    test_settleOnceOnly
+    test_settleRejectsMismatchedRequest
+    test_settleRejectsWrongEmitter
+    test_withoutG4_acceptsTentativeEvidence
+
+test/unit/BondToken.t.sol
+  BondTokenTest
+    test_G5_adminCannotTouchEscrow
+    test_G5_userCannotSendToBridge
+    test_G6_authorisationIsSingleUse
+    test_G6_mintAuthorisedBatch
+    test_G6_mintAuthorisedWithMerkleProof
+    test_G6_rejectsWrongEvidenceAndSigners
+    test_G6_roleOnlyMintDisabled
+    test_bridgeHooksRestricted
+    test_cancelMayBurnFrozenUnits
+    test_forcedTransferAndRecoverRequireEligibleRecipient
+    test_forcedTransferClipsFrozen
+    test_freezeBounds
+    test_mintAuthorised
+    test_mintOnlyOnHomeChain
+    test_mintRequiresAgentAndEligibility
+    test_postCreditFreezeHook
+    test_recoverMovesBalanceAndFreeze
+    test_redeemBurnsFreeUnitsOnly
+    test_transferRespectsFreezeAndEligibility
+    test_wrappedTokenHasNoExtinctionInLockMode
+
+test/unit/CrossChainBridge.t.sol
+  CrossChainBridgeTest
+    test_G1_replayRejected
+    test_G2_tentativeRejected
+    test_G3_refundNeedsAbortEvidence
+    test_G7_nonceAssignedBySource
+    test_abortRequiresDeadline
+    test_abortRequiresFinalisedDebit
+    test_abortThenRefund
+    test_creditHappyPath
+    test_creditRejectsTamperedDescriptor
+    test_creditRejectsWrongDestination
+    test_creditToIneligibleRecipientReverts
+    test_debitRejectsUnknownOrSameChain
+    test_debitRespectsFreeze
+    test_reverseDirectionBurnMode
+

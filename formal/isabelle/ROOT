@@ -1,0 +1,4 @@
+session "RWA_Claim_Integrity" = HOL +
+  options [document = false]
+  theories
+    ClaimIntegrity

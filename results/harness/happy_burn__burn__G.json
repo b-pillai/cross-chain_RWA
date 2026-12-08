@@ -1,0 +1,301 @@
+{
+  "scenario": "happy_burn",
+  "mode": "burn",
+  "config": "G",
+  "k_final": 3,
+  "wall_seconds": 2.508,
+  "steps": [
+    {
+      "step": "IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 15,
+        "B": 14,
+        "R": 13
+      }
+    },
+    {
+      "step": "Debit A->B alice->bob 40 (tentative)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 40,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 60,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 16,
+        "B": 14,
+        "R": 13
+      }
+    },
+    {
+      "step": "Credit on B with tentative attestation",
+      "outcome": "reverted: NotFinal",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 40,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 60,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 16,
+        "B": 14,
+        "R": 13
+      }
+    },
+    {
+      "step": "A mines 3 blocks (debit final)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 40,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 60,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 19,
+        "B": 14,
+        "R": 13
+      }
+    },
+    {
+      "step": "Credit on B (finalised)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 40,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 60,
+      "supB": 40,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 19,
+        "B": 15,
+        "R": 13
+      }
+    },
+    {
+      "step": "Debit B->A bob->carol 15, finalise, credit on A",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 25,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 75,
+      "supB": 25,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 20,
+        "B": 19,
+        "R": 13
+      }
+    },
+    {
+      "step": "Redeem 10 on A (pending)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 90,
+      "inFlight": 0,
+      "pending": 10,
+      "wrappedB": 25,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 65,
+      "supB": 25,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 21,
+        "B": 19,
+        "R": 13
+      }
+    },
+    {
+      "step": "Settle redemption (finalised)",
+      "outcome": "ok",
+      "Out": 90,
+      "E": 90,
+      "U": 0,
+      "holders": 90,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 25,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 65,
+      "supB": 25,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 24,
+        "B": 19,
+        "R": 14
+      }
+    },
+    {
+      "step": "Redeem 5 on B, finalise, settle",
+      "outcome": "ok",
+      "Out": 85,
+      "E": 85,
+      "U": 0,
+      "holders": 85,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 20,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 65,
+      "supB": 20,
+      "I1": true,
+      "I1eq": true,
+      "J": null,
+      "J_bridge": true,
+      "heights": {
+        "A": 24,
+        "B": 23,
+        "R": 15
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116938,
+      "block": 10
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 129835,
+      "block": 15
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 119490,
+      "block": 16
+    },
+    {
+      "step": "Credit on B (finalised=True)",
+      "gasUsed": 184030,
+      "block": 15
+    },
+    {
+      "step": "Debit B->A",
+      "gasUsed": 119502,
+      "block": 16
+    },
+    {
+      "step": "Credit on A (finalised=True)",
+      "gasUsed": 166918,
+      "block": 20
+    },
+    {
+      "step": "Redeem on A",
+      "gasUsed": 86944,
+      "block": 21
+    },
+    {
+      "step": "Settle (finalised=True)",
+      "gasUsed": 129169,
+      "block": 14
+    },
+    {
+      "step": "Redeem on B",
+      "gasUsed": 86944,
+      "block": 20
+    },
+    {
+      "step": "Settle (finalised=True)",
+      "gasUsed": 94969,
+      "block": 15
+    }
+  ],
+  "final": {
+    "step": "Redeem 5 on B, finalise, settle",
+    "outcome": "ok",
+    "Out": 85,
+    "E": 85,
+    "U": 0,
+    "holders": 85,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 20,
+    "escrowA": 0,
+    "bridgeB": 0,
+    "supA": 65,
+    "supB": 20,
+    "I1": true,
+    "I1eq": true,
+    "J": null,
+    "J_bridge": true,
+    "heights": {
+      "A": 24,
+      "B": 23,
+      "R": 15
+    }
+  }
+}

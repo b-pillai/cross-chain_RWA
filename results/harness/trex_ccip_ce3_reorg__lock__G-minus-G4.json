@@ -1,0 +1,210 @@
+{
+  "scenario": "trex_ccip_ce3_reorg",
+  "mode": "lock",
+  "config": "G-minus-G4",
+  "k_final": 3,
+  "wall_seconds": 1.716,
+  "steps": [
+    {
+      "step": "TREX IssueAuth+Mint 100 to alice",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 0,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 585,
+        "B": 461,
+        "R": 412
+      }
+    },
+    {
+      "step": "CCIP debit A->B alice->bob 60",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 40,
+      "inFlight": 60,
+      "pending": 0,
+      "wrappedB": 0,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 0,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 586,
+        "B": 461,
+        "R": 412
+      }
+    },
+    {
+      "step": "CCIP credit on B (finalised)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 589,
+        "B": 463,
+        "R": 412
+      }
+    },
+    {
+      "step": "TREX redeem 40 on A at depth 0 (tentative)",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 100,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 0,
+      "pending": 40,
+      "wrappedB": 60,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 60,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 590,
+        "B": 463,
+        "R": 412
+      }
+    },
+    {
+      "step": "Registry settles on tentative evidence",
+      "outcome": "ok",
+      "Out": 60,
+      "E": 60,
+      "U": 0,
+      "holders": 60,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 60,
+      "supB": 60,
+      "I1": true,
+      "I1eq": true,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 590,
+        "B": 463,
+        "R": 413
+      }
+    },
+    {
+      "step": "Reorg_A: revert to pre-redemption snapshot, mine 4",
+      "outcome": "ok",
+      "Out": 100,
+      "E": 60,
+      "U": 0,
+      "holders": 100,
+      "inFlight": 0,
+      "pending": 0,
+      "wrappedB": 60,
+      "escrowA": 60,
+      "bridgeB": 0,
+      "supA": 100,
+      "supB": 60,
+      "I1": false,
+      "I1eq": false,
+      "J": true,
+      "J_bridge": true,
+      "heights": {
+        "A": 593,
+        "B": 463,
+        "R": 413
+      }
+    }
+  ],
+  "gas": [
+    {
+      "step": "IssueAuth",
+      "gasUsed": 116962,
+      "block": 409
+    },
+    {
+      "step": "Mint",
+      "gasUsed": 143733,
+      "block": 585
+    },
+    {
+      "step": "Debit A->B",
+      "gasUsed": 417398,
+      "block": 586
+    },
+    {
+      "step": "CCIP credit on B (final=True)",
+      "gasUsed": 143703,
+      "block": 463
+    },
+    {
+      "step": "Redeem on A",
+      "gasUsed": 87331,
+      "block": 590
+    },
+    {
+      "step": "Settle (finalised=False)",
+      "gasUsed": 129006,
+      "block": 413
+    }
+  ],
+  "final": {
+    "step": "Reorg_A: revert to pre-redemption snapshot, mine 4",
+    "outcome": "ok",
+    "Out": 100,
+    "E": 60,
+    "U": 0,
+    "holders": 100,
+    "inFlight": 0,
+    "pending": 0,
+    "wrappedB": 60,
+    "escrowA": 60,
+    "bridgeB": 0,
+    "supA": 100,
+    "supB": 60,
+    "I1": false,
+    "I1eq": false,
+    "J": true,
+    "J_bridge": true,
+    "heights": {
+      "A": 593,
+      "B": 463,
+      "R": 413
+    }
+  },
+  "adapter": "ccip"
+}
